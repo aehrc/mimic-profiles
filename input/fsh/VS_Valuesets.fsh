@@ -22,6 +22,14 @@ Description: "Encounter types used in MIMIC: the CPT and HCPCS Level II codes re
 * $SCT#308335008 "Patient encounter procedure"
 
 
+// ------------------ Medication -----------------------------------------
+ValueSet: MimicMedicationPoeIv
+Id: mimic-medication-poe-iv
+Title: "MIMIC IV therapy and TPN order types"
+Description: "The POE order types (poe.order_type) that are recorded as the category of medication requests and administrations: IV therapy and TPN."
+* include codes from system $MimicMedicationPoeIvCS
+
+
 // ------------------ Microbiology -----------------------------------------
 ValueSet: MimicMicroInterpretation
 Id: mimic-micro-interpretation

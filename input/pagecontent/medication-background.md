@@ -45,7 +45,7 @@ The medication CodeSystems that were generated were:
 | --- | --- | --- | --- |
 | medication-formulary-drug-cd | prescriptions.formulary_drug_cd and emar_detail.product_code | Medication for MedicationRequest and MedicationAdministration | For requests, can be part of med mixes |
 | medication-name | prescriptions.drug, pharmacy.medication, emar.medication | Medication for MedicationRequest, MedicationDispense and MedicationAdministration | |
-| medication-poe-iv | poe.order_type | Medication for MedicationAdministration | Only used if product code and drug name are not present |
+| medication-poe-iv | poe.order_type | Category of MedicationRequest and MedicationAdministration | IV therapy and TPN orders. These are order types rather than medications, so they are recorded in `category`, and the medication is UNK when there is no product code or drug name |
 | NDC (`http://hl7.org/fhir/sid/ndc`) | prescriptions.ndc, medrecon.ndc | Medication for MedicationRequest, MedicationStatement | Standard code system. NDCs are converted to the 10-digit hyphenated form required by [Using NDC with HL7 Standards](https://terminology.hl7.org/NDC.html), using the RxNorm NDC history |
 | medication-ndc | prescriptions.ndc, medrecon.ndc | Medication for MedicationRequest, MedicationStatement | Only the NDCs whose hyphenated form is not known, in the 11-digit form recorded in MIMIC |
 | medication-gsn | prescriptions.gsn, pyxis.gsn, medrecon.gsn | Medication for MedicationRequest, MedicationDispense and MedicationStatement | A prescriptions row can contain more than one GSN, separated by spaces; each one is a separate coding |

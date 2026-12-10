@@ -9,7 +9,7 @@
     "status": "draft",
     "date": "2026-07-10",
     "publisher": "KinD Lab",
-    "description": "All MIMIC medication codes (mimic-medication) plus v3-NullFlavor UNK, used by hospital MedicationAdministration records where the administered drug could not be coded.",
+    "description": "All MIMIC medication codes (mimic-medication) plus v3-NullFlavor UNK, used by hospital MedicationRequest and MedicationAdministration records when there is no product code or medication name, such as IV therapy and TPN orders.",
     "compose": {
         "include": [
             {

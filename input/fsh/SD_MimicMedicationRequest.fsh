@@ -40,7 +40,10 @@ Description:    "A MIMIC medication request profile based on the FHIR R4 medicat
 * identifier[POE_ID].value 1..1
 
 // binding to MIMIC terminology
-* medication[x] from $MimicMedicationCodes (required)
+// UNK is used for IV therapy and TPN orders that have no medication name
+* medication[x] from $MimicMedicationWithUnknown (required)
+* category from MimicMedicationPoeIv (required)
+* category ^short = "The order type (poe.order_type) of IV therapy and TPN orders"
 * dosageInstruction.timing.code from $MimicMedicationFrequency
 * dosageInstruction.route from $MimicMedicationRoute
 

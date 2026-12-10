@@ -14,10 +14,10 @@
 |emar_detail|product_code|MedicationAdministration.medicationCodeableConcept.coding:formularyDrugCd|[MimicMedicationAdministration]|Set when present (mimic-medication-formulary-drug-cd)|
 |emar|medication|MedicationAdministration.medicationCodeableConcept.coding:name|[MimicMedicationAdministration]|Set when present (mimic-medication-name)|
 |emar_detail, emar|product_description, medication|MedicationAdministration.medicationCodeableConcept.text|[MimicMedicationAdministration]|emar_detail.product_description if present, otherwise emar.medication|
-|poe|order_type|MedicationAdministration.medicationCodeableConcept|[MimicMedicationAdministration]|Used for IV and TPN medication|
+|poe|order_type|MedicationAdministration.category|[MimicMedicationAdministration]|Set when the order type is IV therapy or TPN (mimic-medication-poe-iv)|
 {: .grid #grid}
 
 * MedicationAdministration.status is fixed to 'completed'
-* MedicationAdministration.medicationCodeableConcept set to 'UNK' if product_code, medication, and poe.order_type are all NULL
+* MedicationAdministration.medicationCodeableConcept is set to 'UNK' (`http://terminology.hl7.org/CodeSystem/v3-NullFlavor`) if product_code and medication are both NULL. This includes IV therapy and TPN orders that have no product code or medication name, whose order type is recorded in MedicationAdministration.category.
 
 {% include link-list.md %}

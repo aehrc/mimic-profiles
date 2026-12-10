@@ -23,9 +23,11 @@ Description:    "A MIMIC medication administration profile based on the base FHI
 * medication[x] only CodeableConcept
 
 // binding to MIMIC terminology
-// mimic-medication + v3-NullFlavor#UNK: 931 of 27.7M rows carry UNK where the
-// administered drug could not be coded (intentional upstream ETL null-flavoring)
+// mimic-medication plus v3-NullFlavor#UNK, which is used when there is no
+// product code or medication name, including IV therapy and TPN orders
 * medication[x] from $MimicMedicationWithUnknown (required)
+* category from MimicMedicationPoeIv (required)
+* category ^short = "The order type (poe.order_type) of IV therapy and TPN orders"
 * medicationCodeableConcept.text ^short = "The product description or medication name recorded in the source row"
 
 // one coding for each code recorded in the source row, sliced on the code system
@@ -42,6 +44,7 @@ Description:    "A MIMIC medication administration profile based on the base FHI
 * medicationCodeableConcept.coding[name].system = $MimicMedicationName
 * medicationCodeableConcept.coding[name] ^short = "Medication name (emar.medication)"
 * medicationCodeableConcept.coding[unknown].system = $NullFlavor
+* medicationCodeableConcept.coding[unknown] = $NullFlavor#UNK
 * medicationCodeableConcept.coding[unknown] ^short = "UNK, when there is no product code or medication name"
 * dosage.method from $MimicMedicationMethod
 * dosage.route from $MimicMedicationRoute

@@ -9,7 +9,7 @@
     "status": "draft",
     "date": "2022-09-21T13:59:43-04:00",
     "publisher": "KinD Lab",
-    "description": "All medication codesystems combined for MIMIC. Contains medication-formulary-drug-cd, medication-icu, medication-name, medication-gsn, medication-ndc, medication-poe-iv and the standard NDC code system (http://hl7.org/fhir/sid/ndc)",
+    "description": "All medication codesystems combined for MIMIC. Contains medication-formulary-drug-cd, medication-icu, medication-name, medication-gsn, medication-ndc and the standard NDC code system (http://hl7.org/fhir/sid/ndc)",
     "compose": {
         "include": [
             {
@@ -26,9 +26,6 @@
             },
             {
                 "system": "http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-medication-ndc"
-            },
-            {
-                "system": "http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-medication-poe-iv"
             },
             {
                 "system": "http://hl7.org/fhir/sid/ndc"

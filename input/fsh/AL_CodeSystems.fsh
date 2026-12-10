@@ -25,6 +25,7 @@ Alias: $MimicMedicationICU = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-me
 Alias: $MimicMedicationMethodICU_CS = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-medication-method-icu
 Alias: $MimicMedicationFrequencyCS = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-medication-frequency
 Alias: $MimicMedicationRouteCS = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-medication-route
+Alias: $MimicMedicationPoeIvCS = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-medication-poe-iv
 
 // condition
 Alias: $ConditionCategory = http://terminology.hl7.org/CodeSystem/condition-category
