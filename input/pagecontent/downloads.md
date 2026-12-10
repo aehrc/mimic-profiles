@@ -9,3 +9,6 @@ The MIMI-IV-on-FHIR demo data can be downloaded from Physionet in NDJSON format.
 ### Full Data
 The MIMIC-IV-on-FHIR full data can be download from Physionet in NDJSON format. Credentialled access is required to gain access to the full dataset.
 - TBD
+
+### Generating the data
+MIMIC-IV-on-FHIR is generated from the MIMIC-IV and MIMIC-IV-ED CSV files by the [mimic-fhir](https://github.com/kind-lab/mimic-fhir) build. The build transforms the data with SQL in [DuckDB](https://duckdb.org/), and writes the resources of each profile in two formats: FHIR R4 NDJSON, and [Parquet on FHIR](https://github.com/aehrc/parquet-on-fhir). The output can be validated against the profiles in this guide with the [HL7 FHIR validator](https://confluence.hl7.org/display/FHIR/Using+the+FHIR+Validator).

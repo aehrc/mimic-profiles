@@ -7,56 +7,41 @@
     "name": "MimicServices",
     "title": "MimicServices",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "The hospital services for MIMIC",
     "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-services",
     "content": "complete",
     "concept": [
         {
-            "code": "TRAUM"
-        },
-        {
-            "code": "DENT"
+            "code": "CMED"
         },
         {
             "code": "CSURG"
         },
         {
-            "code": "CMED"
-        },
-        {
-            "code": "ORTHO"
+            "code": "DENT"
         },
         {
             "code": "ENT"
         },
         {
+            "code": "EYE"
+        },
+        {
             "code": "GU"
-        },
-        {
-            "code": "NMED"
-        },
-        {
-            "code": "SURG"
-        },
-        {
-            "code": "TSURG"
         },
         {
             "code": "GYN"
         },
         {
-            "code": "VSURG"
-        },
-        {
             "code": "MED"
         },
         {
-            "code": "NSURG"
+            "code": "NMED"
         },
         {
-            "code": "PSYCH"
+            "code": "NSURG"
         },
         {
             "code": "OBS"
@@ -65,10 +50,25 @@
             "code": "OMED"
         },
         {
-            "code": "EYE"
+            "code": "ORTHO"
         },
         {
             "code": "PSURG"
+        },
+        {
+            "code": "PSYCH"
+        },
+        {
+            "code": "SURG"
+        },
+        {
+            "code": "TRAUM"
+        },
+        {
+            "code": "TSURG"
+        },
+        {
+            "code": "VSURG"
         }
     ]
 }

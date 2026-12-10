@@ -10,7 +10,7 @@ Usage:          #example
 * status = http://hl7.org/fhir/observation-status#final "Final"
 * subject = Reference(ExampleMimicPatientED)
 * encounter = Reference(ExampleMimicEncounterED)
-* effectiveDateTime = 2116-06-10T00:32:00.000Z
+* effectiveDateTime = 2116-06-10T00:32:00+00:00
 * code = $LNC#85354-9 "Blood pressure panel with all children optional"
 * component[+].code = http://loinc.org#8480-6 "Systolic blood pressure"
 * component[=].valueQuantity = 106 'mm[Hg]' "mmHg"

@@ -8,4 +8,4 @@ Usage: #example
 * identifier.value = "76856812"
 * type = $MimicLabFluid#Blood
 * subject = Reference(ExampleMimicPatient)
-* collection.collectedDateTime = "2142-07-31T18:20:00-04:00"
+* collection.collectedDateTime = "2142-07-31T18:20:00+00:00"

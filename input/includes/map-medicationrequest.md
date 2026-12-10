@@ -16,6 +16,14 @@
 |prescriptions|one_hr_max|MedicationRequest.dosageInstruction.maxDosePerPeriod|[MimicMedicationRequest]||
 |prescriptions|starttime|MedicationRequest.dispenseRequest.validityPeriod.start|[MimicMedicationRequest]||
 |prescriptions|stoptime|MedicationRequest.dispenseRequest.validityPeriod.end|[MimicMedicationRequest]||
+|poe|poe_id|MedicationRequest.id|[MimicMedicationRequest]|For orders in emar without a prescription; convert to UUID5|
+|poe|poe_id|MedicationRequest.identifier:POE_ID|[MimicMedicationRequest]||
+|poe|subject_id|MedicationRequest.subject|[MimicMedicationRequest]|convert to UUID5|
+|poe|hadm_id|MedicationRequest.encounter|[MimicMedicationRequest]|convert to UUID5|
+|poe|ordertime|MedicationRequest.authoredOn|[MimicMedicationRequest]||
+|poe|order_status|MedicationRequest.status|[MimicMedicationRequest]||
+|emar|medication|MedicationRequest.medicationCodeableConcept|[MimicMedicationRequest]|mimic-medication-name; UNK (`http://terminology.hl7.org/CodeSystem/v3-NullFlavor`) when there is no medication name|
+|poe|order_type|MedicationRequest.category|[MimicMedicationRequest]|Set when the order type is IV therapy or TPN (mimic-medication-poe-iv)|
 {: .grid #grid}
 
 * MedicationRequest.intent is fixed to 'order'

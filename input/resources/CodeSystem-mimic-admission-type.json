@@ -7,38 +7,37 @@
     "name": "MimicAdmissionType",
     "title": "MimicAdmissionType",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "The admission type for MIMIC",
-    "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-admission-type",
     "content": "complete",
     "concept": [
         {
-            "code": "EU OBSERVATION"
-        },
-        {
-            "code": "URGENT"
-        },
-        {
-            "code": "ELECTIVE"
-        },
-        {
             "code": "AMBULATORY OBSERVATION"
-        },
-        {
-            "code": "SURGICAL SAME DAY ADMISSION"
-        },
-        {
-            "code": "DIRECT OBSERVATION"
         },
         {
             "code": "DIRECT EMER."
         },
         {
-            "code": "OBSERVATION ADMIT"
+            "code": "DIRECT OBSERVATION"
+        },
+        {
+            "code": "ELECTIVE"
+        },
+        {
+            "code": "EU OBSERVATION"
         },
         {
             "code": "EW EMER."
+        },
+        {
+            "code": "OBSERVATION ADMIT"
+        },
+        {
+            "code": "SURGICAL SAME DAY ADMISSION"
+        },
+        {
+            "code": "URGENT"
         }
     ]
 }

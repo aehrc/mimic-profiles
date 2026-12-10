@@ -28,7 +28,7 @@ The MIMIC-IV Profiles and the resulting datastore MIMIC-IV-on-FHIR are meant for
   - [General Guidance]\: This page walks through the general guidance for using MIMIC-IV-on-FHIR.
   - [Terminology Guide]\: This page walks through the decisions and usage of terminology.
   - [Applications]\: This page lists out potential applciations for the MIMIC-IV-on-FHIR datastore.
-  - [Tutorials]\: This page details tutorials that were developed to accelerate adoption of the data.
+  - [Tutorials]\: This page describes how to load and analyse the data.
   - [Future Work]\: This page includes the future direction for this IG.
 - Subsets\: These pages detail subsets of the IG that can be explored. 
   - [Microbiology Subset]\:  This page guide the user through the microbiology workflows found in MIMIC-IV-on-FHIR.

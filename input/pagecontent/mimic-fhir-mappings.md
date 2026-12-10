@@ -1,10 +1,10 @@
 ### MIMIC to FHIR Mappings
-The MIMIC-IV database was converted into FHIR. The tables from MIMIC-IV were each mapped to a one or more resources. The diagram below depicts these mappings:
+The MIMIC-IV database was converted into FHIR. The conversion is done by the [mimic-fhir](https://github.com/kind-lab/mimic-fhir) build, which transforms the MIMIC CSV files with SQL in [DuckDB](https://duckdb.org/) and writes the resources of each profile as FHIR R4 NDJSON and as a [Parquet on FHIR](https://github.com/aehrc/parquet-on-fhir) table. The tables from MIMIC-IV were each mapped to a one or more resources. The diagram below depicts these mappings:
 
 
 {% include img.html img="mimic-to-fhir-mappings.png" caption="Overall mappings MIMIC to FHIR" %}
 
-Custom profiles were created to house the tables coming into FHIR. This was necessary to handle the unique terminology coming from MIMIC. In the following sections you will see tables detailing the mapping from each MIMIC table to these MIMIC-FHIR profiles.
+Custom profiles were created to house the tables coming into FHIR. This was necessary to handle the unique terminology coming from MIMIC. In the following sections you will see tables detailing the mapping from each MIMIC table to these MIMIC-FHIR profiles. All times are written as the MIMIC wall-clock time with the offset `+00:00`, as described in [Dates and times](guidance.html#dates-and-times).
 
 ### Condition
 

@@ -44,15 +44,16 @@ The medication CodeSystems that were generated were:
 | CodeSystem | Source | Usage | Notes|
 | --- | --- | --- | --- |
 | medication-formulary-drug-cd | prescriptions.formulary_drug_cd and emar_detail.product_code | Medication for MedicationRequest and MedicationAdministration | For requests, can be part of med mixes |
-| medication-name | prescriptions.drug, pharmacy.medication, emar.medication | Medication for MedicationDispense and some MedicationAdministration | Only used in medadmin if drug product_code is not present |
-| medication-poe-iv | poe.order_type | Medication for MedicationAdministration | Only used if product code and drug name are not present |
-| medication-ndc | prescriptions.ndc | Medication for MedicationRequest | NDC is used as the primary identifier in medication coming out of prescriptions |
-| medication-gsn | prescriptions.gsn | Medication for MedicationRequest | GSN is the secondary identifier in medication coming out of prescriptions |
+| medication-name | prescriptions.drug, pharmacy.medication, emar.medication | Medication for MedicationRequest, MedicationDispense and MedicationAdministration | |
+| medication-poe-iv | poe.order_type | Category of MedicationRequest and MedicationAdministration | IV therapy and TPN orders. These are order types rather than medications, so they are recorded in `category`, and the medication is UNK when there is no product code or drug name |
+| NDC (`http://hl7.org/fhir/sid/ndc`) | prescriptions.ndc, medrecon.ndc | Medication for MedicationRequest, MedicationStatement | Standard code system. NDCs are converted to the 10-digit hyphenated form required by [Using NDC with HL7 Standards](https://terminology.hl7.org/NDC.html), looked up with the RxNav getNDCProperties API, or derived when only one layout (4-4-2, 5-3-2 or 5-4-1) is possible or the labeler code length is known from other NDCs of the same labeler |
+| medication-ndc | prescriptions.ndc, medrecon.ndc | Medication for MedicationRequest, MedicationStatement | Only the NDCs whose hyphenated form is not known, in the 11-digit form recorded in MIMIC |
+| medication-gsn | prescriptions.gsn, pyxis.gsn, medrecon.gsn | Medication for MedicationRequest, MedicationDispense and MedicationStatement | A prescriptions row can contain more than one GSN, separated by spaces; each one is a separate coding |
 | medication-icu | d_items.itemid for inputevents| Medication for MedicationAdministrationICU | ICU meds are stored separately from the rest of the medication |
 {: .grid #grid}
 
 
-For the generation of medication resources the CodeSystems were effectively translated into fhir resources. The exception was prescription medication. Since there are multiple identifiers in prescriptions (ndc, gsn, formulary_drug_cd, drug name) more distinct medication were created. Some notes from creating prescription medication:
+For the generation of medication resources the CodeSystems were effectively translated into fhir resources. The exception was prescription medication. Since there are multiple identifiers in prescriptions (ndc, gsn, formulary_drug_cd, drug name) more distinct medication were created. Each Medication created from prescriptions has one coding in `Medication.code` for each code that is recorded in the source row: the NDC, the formulary drug code, each GSN and the drug name, with the drug name also in `Medication.code.text`. MedicationAdministration resources created from emar have a coding for the product code and for the medication name, when they are recorded, with the product description (or the medication name) in `text`. The codings are sliced on the code system in [MimicMedication], [MimicMedicationAdministration] and [MimicMedicationStatementED]. Some notes from creating prescription medication:
 - Medication NDC can map to multiple gsn and formulary drug codes.
 - Medication GSN can map to multiple ndc and formulary drug codes.
 - Medication formulary drug codes often map to multiple NDC and GSN.

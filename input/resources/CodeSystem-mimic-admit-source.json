@@ -7,59 +7,59 @@
     "name": "MimicAdmitSource",
     "title": "MimicAdmitSource",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "The admission source for MIMIC",
     "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-admit-source",
     "content": "complete",
     "concept": [
         {
-            "code": "AMBULATORY SURGERY TRANSFER"
-        },
-        {
-            "code": "TRANSFER FROM SKILLED NURSING FACILITY"
-        },
-        {
-            "code": "OTHER"
-        },
-        {
-            "code": "HELICOPTER"
-        },
-        {
-            "code": "INTERNAL TRANSFER TO OR FROM PSYCH"
-        },
-        {
-            "code": "EMERGENCY ROOM"
-        },
-        {
-            "code": "PACU"
-        },
-        {
             "code": "AMBULANCE"
+        },
+        {
+            "code": "AMBULATORY SURGERY TRANSFER"
         },
         {
             "code": "CLINIC REFERRAL"
         },
         {
-            "code": "PROCEDURE SITE"
+            "code": "EMERGENCY ROOM"
         },
         {
-            "code": "UNKNOWN"
-        },
-        {
-            "code": "WALK-IN/SELF REFERRAL"
-        },
-        {
-            "code": "WALK IN"
-        },
-        {
-            "code": "PHYSICIAN REFERRAL"
+            "code": "HELICOPTER"
         },
         {
             "code": "INFORMATION NOT AVAILABLE"
         },
         {
+            "code": "INTERNAL TRANSFER TO OR FROM PSYCH"
+        },
+        {
+            "code": "OTHER"
+        },
+        {
+            "code": "PACU"
+        },
+        {
+            "code": "PHYSICIAN REFERRAL"
+        },
+        {
+            "code": "PROCEDURE SITE"
+        },
+        {
             "code": "TRANSFER FROM HOSPITAL"
+        },
+        {
+            "code": "TRANSFER FROM SKILLED NURSING FACILITY"
+        },
+        {
+            "code": "UNKNOWN"
+        },
+        {
+            "code": "WALK IN"
+        },
+        {
+            "code": "WALK-IN/SELF REFERRAL"
         }
     ]
 }

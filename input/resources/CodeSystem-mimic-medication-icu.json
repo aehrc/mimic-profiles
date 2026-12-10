@@ -7,7 +7,7 @@
     "name": "MimicMedicationIcu",
     "title": "MimicMedicationIcu",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "All medication found in the ICU, derived from mimiciv_icu.d_items",
     "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-medication-icu",
@@ -574,10 +574,6 @@
             "display": "Insulin - Humalog"
         },
         {
-            "code": "225877",
-            "display": "Isoniazid"
-        },
-        {
             "code": "225147",
             "display": "Argatroban"
         },
@@ -672,18 +668,6 @@
         {
             "code": "225174",
             "display": "Hetastarch (Hespan) 6%"
-        },
-        {
-            "code": "225879",
-            "display": "Levofloxacin"
-        },
-        {
-            "code": "225881",
-            "display": "Linezolid"
-        },
-        {
-            "code": "225882",
-            "display": "Mefloquine"
         },
         {
             "code": "225795",
@@ -848,6 +832,22 @@
         {
             "code": "225876",
             "display": "Imipenem/Cilastatin"
+        },
+        {
+            "code": "225877",
+            "display": "Isoniazid"
+        },
+        {
+            "code": "225879",
+            "display": "Levofloxacin"
+        },
+        {
+            "code": "225881",
+            "display": "Linezolid"
+        },
+        {
+            "code": "225882",
+            "display": "Mefloquine"
         },
         {
             "code": "225883",

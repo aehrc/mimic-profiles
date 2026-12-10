@@ -7,299 +7,314 @@
     "name": "MimicMedicationFrequency",
     "title": "MimicMedicationFrequency",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "The medication frequency reported for medication delivery in MIMIC",
     "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-medication-frequency",
     "content": "complete",
     "concept": [
         {
-            "code": "Q36H"
-        },
-        {
-            "code": "PRE & POST HYDRATION"
-        },
-        {
-            "code": "Q4-6H:PRN"
-        },
-        {
-            "code": "X1:PRN"
-        },
-        {
-            "code": "QTUTHUR"
-        },
-        {
-            "code": "Q12H:PRN"
-        },
-        {
-            "code": "ONCE:STAT"
-        },
-        {
-            "code": "Q6H"
-        },
-        {
-            "code": "Q6H:PRN"
-        },
-        {
-            "code": "Q18H"
-        },
-        {
-            "code": "3X/DAY"
-        },
-        {
-            "code": "Q1MO"
-        },
-        {
-            "code": "DAILY"
-        },
-        {
-            "code": "POST HD"
-        },
-        {
-            "code": "EVERY 3 DAYS"
-        },
-        {
-            "code": "BOLUS"
-        },
-        {
-            "code": "X1, THEN POST HD"
-        },
-        {
-            "code": "Q6WEEKS"
-        },
-        {
-            "code": "DAYS"
-        },
-        {
-            "code": "1X/WEEK"
-        },
-        {
-            "code": "Q6-8H:PRN"
-        },
-        {
-            "code": "Q3H"
-        },
-        {
-            "code": "Q48H"
-        },
-        {
-            "code": "BIDWM"
-        },
-        {
-            "code": "Q96H"
-        },
-        {
-            "code": "Q15MIN:PRN"
-        },
-        {
-            "code": "Q24H"
-        },
-        {
-            "code": "MR X1"
-        },
-        {
-            "code": "HS"
-        },
-        {
-            "code": "X1"
-        },
-        {
-            "code": "Q72H"
-        },
-        {
-            "code": "DAILY:PRN"
-        },
-        {
-            "code": "ONCE MR1:PRN"
-        },
-        {
-            "code": "QODHS"
-        },
-        {
-            "code": "6X/WEEK"
-        },
-        {
-            "code": "Q 12H"
-        },
-        {
-            "code": "QTUTHSA"
-        },
-        {
-            "code": "EVERY OTHER DAY:PRN"
-        },
-        {
-            "code": "TITRATE TO RASS"
-        },
-        {
-            "code": "Q5H:PRN"
-        },
-        {
-            "code": "QPM:PRN"
-        },
-        {
-            "code": "ONCE:PRN"
-        },
-        {
-            "code": "ON CALL TO OR"
-        },
-        {
-            "code": "PRE-HYDRATION"
-        },
-        {
-            "code": "QID"
-        },
-        {
-            "code": "BREAKFAST"
-        },
-        {
-            "code": "INFUSION"
-        },
-        {
-            "code": "TID"
-        },
-        {
-            "code": "2X/DAY"
-        },
-        {
-            "code": "Q6H:ASDIR"
-        },
-        {
-            "code": "2X/WEEK"
-        },
-        {
-            "code": "7X/DAY"
-        },
-        {
-            "code": "QHS:PRN"
-        },
-        {
-            "code": "QOW"
-        },
-        {
-            "code": "X2 PRN"
-        },
-        {
-            "code": "3X/WEEK"
-        },
-        {
-            "code": "QID:PRN"
-        },
-        {
             "code": "1X"
-        },
-        {
-            "code": "QSUN"
-        },
-        {
-            "code": "ASDIR"
-        },
-        {
-            "code": "QPM"
-        },
-        {
-            "code": "TITRATE TO"
-        },
-        {
-            "code": "DAILY16"
-        },
-        {
-            "code": "MRX3:PRN"
-        },
-        {
-            "code": "QTUES"
-        },
-        {
-            "code": "QAM:PRN"
-        },
-        {
-            "code": "POST-HYDRATION"
-        },
-        {
-            "code": "Q16H"
-        },
-        {
-            "code": "5X/WEEK"
-        },
-        {
-            "code": "QMOWEFR"
-        },
-        {
-            "code": "X1 PRN SHIVERING"
-        },
-        {
-            "code": "Q4HWA"
-        },
-        {
-            "code": "ONCE"
-        },
-        {
-            "code": "EVERY 4 WEEKS"
-        },
-        {
-            "code": "PRN PAIN Q5MIN"
-        },
-        {
-            "code": "QHD"
-        },
-        {
-            "code": "MWF"
-        },
-        {
-            "code": "Q5MIN"
-        },
-        {
-            "code": "Q12H"
         },
         {
             "code": "1X/DAY"
         },
         {
-            "code": "Q8H:PRN"
+            "code": "1X/WEEK"
         },
         {
-            "code": "QAM"
-        },
-        {
-            "code": "Q 24H"
-        },
-        {
-            "code": "Q2H"
-        },
-        {
-            "code": "NOON"
-        },
-        {
-            "code": "HD PROTOCOL"
-        },
-        {
-            "code": "QHS"
-        },
-        {
-            "code": "ONCE PER LUMEN (2 LUMEN)"
-        },
-        {
-            "code": "Q5 MIN"
-        },
-        {
-            "code": "QMONTHUR"
+            "code": "1X:ASDIR"
         },
         {
             "code": "1XHS"
         },
         {
-            "code": "Q1H PER MOVIPREP PROTOCOL"
+            "code": "2X"
+        },
+        {
+            "code": "2X/DAY"
+        },
+        {
+            "code": "2X/WEEK"
+        },
+        {
+            "code": "3X/DAY"
+        },
+        {
+            "code": "3X/WEEK"
         },
         {
             "code": "4X/DAY"
         },
         {
-            "code": "PREOP ONCE:PRN, MR1:PRN"
+            "code": "4X/WEEK"
+        },
+        {
+            "code": "5X/DAY"
+        },
+        {
+            "code": "5X/DAY:PRN"
+        },
+        {
+            "code": "5X/WEEK"
+        },
+        {
+            "code": "6X/DAY"
+        },
+        {
+            "code": "6X/WEEK"
+        },
+        {
+            "code": "7X/DAY"
+        },
+        {
+            "code": "8X/DAY"
+        },
+        {
+            "code": "ASDIR"
+        },
+        {
+            "code": "ASDIR8"
+        },
+        {
+            "code": "BID"
+        },
+        {
+            "code": "BID:PRN"
+        },
+        {
+            "code": "BIDPC"
+        },
+        {
+            "code": "BIDWM"
+        },
+        {
+            "code": "BOLUS"
+        },
+        {
+            "code": "BREAKFAST"
+        },
+        {
+            "code": "DAILY"
+        },
+        {
+            "code": "DAILY16"
+        },
+        {
+            "code": "DAILY18"
+        },
+        {
+            "code": "DAILY:PRN"
+        },
+        {
+            "code": "DAYS"
+        },
+        {
+            "code": "DINNER"
+        },
+        {
+            "code": "EVERY 2 WEEKS"
+        },
+        {
+            "code": "EVERY 3 DAYS"
+        },
+        {
+            "code": "EVERY 4 WEEKS"
+        },
+        {
+            "code": "EVERY 5 WEEKS"
+        },
+        {
+            "code": "EVERY 8 WEEKS"
+        },
+        {
+            "code": "EVERY OTHER DAY"
+        },
+        {
+            "code": "EVERY OTHER DAY:PRN"
+        },
+        {
+            "code": "HD PROTOCOL"
+        },
+        {
+            "code": "HS"
+        },
+        {
+            "code": "HS:PRN"
+        },
+        {
+            "code": "INFUSION"
+        },
+        {
+            "code": "IV DRIP"
+        },
+        {
+            "code": "LUNCH"
+        },
+        {
+            "code": "MR X1"
+        },
+        {
+            "code": "MRX1:PRN"
+        },
+        {
+            "code": "MRX2:PRN"
+        },
+        {
+            "code": "MRX3:PRN"
+        },
+        {
+            "code": "MWF"
+        },
+        {
+            "code": "NOON"
+        },
+        {
+            "code": "NOW X1"
         },
         {
             "code": "ON CALL"
         },
         {
-            "code": "BID"
+            "code": "ON CALL TO OR"
+        },
+        {
+            "code": "ONCE"
+        },
+        {
+            "code": "ONCE MR1"
+        },
+        {
+            "code": "ONCE MR1:PRN"
+        },
+        {
+            "code": "ONCE MR2"
+        },
+        {
+            "code": "ONCE NOW"
+        },
+        {
+            "code": "ONCE PER LUMEN (1 LUMEN)"
+        },
+        {
+            "code": "ONCE PER LUMEN (2 LUMEN)"
+        },
+        {
+            "code": "ONCE PER LUMEN (3 LUMEN)"
+        },
+        {
+            "code": "ONCE PER LUMEN (4 LUMEN)"
+        },
+        {
+            "code": "ONCE:PRN"
+        },
+        {
+            "code": "ONCE:STAT"
+        },
+        {
+            "code": "POST HD"
+        },
+        {
+            "code": "POST-HYDRATION"
+        },
+        {
+            "code": "PRE & POST HYDRATION"
+        },
+        {
+            "code": "PRE-HYDRATION"
+        },
+        {
+            "code": "PREOP"
+        },
+        {
+            "code": "PREOP ONCE, MR1:PRN"
+        },
+        {
+            "code": "PREOP ONCE:PRN, MR1:PRN"
+        },
+        {
+            "code": "PRN"
+        },
+        {
+            "code": "PRN PAIN Q5MIN"
+        },
+        {
+            "code": "Q 12H"
+        },
+        {
+            "code": "Q 24H"
+        },
+        {
+            "code": "Q 8H"
+        },
+        {
+            "code": "Q12H"
+        },
+        {
+            "code": "Q12H:PRN"
+        },
+        {
+            "code": "Q15MIN:PRN"
+        },
+        {
+            "code": "Q16H"
+        },
+        {
+            "code": "Q18H"
+        },
+        {
+            "code": "Q1H"
+        },
+        {
+            "code": "Q1H PER MOVIPREP PROTOCOL"
+        },
+        {
+            "code": "Q1H:PRN"
+        },
+        {
+            "code": "Q1MO"
+        },
+        {
+            "code": "Q24H"
+        },
+        {
+            "code": "Q2H"
+        },
+        {
+            "code": "Q2H PER MOVIPREP PROTOCOL"
+        },
+        {
+            "code": "Q2H:PRN"
+        },
+        {
+            "code": "Q2W"
+        },
+        {
+            "code": "Q3-4H:PRN"
+        },
+        {
+            "code": "Q30MIN"
+        },
+        {
+            "code": "Q30MIN:PRN"
+        },
+        {
+            "code": "Q36H"
+        },
+        {
+            "code": "Q3H"
+        },
+        {
+            "code": "Q3H:PRN"
+        },
+        {
+            "code": "Q3MO"
+        },
+        {
+            "code": "Q4-6H:PRN"
+        },
+        {
+            "code": "Q48H"
         },
         {
             "code": "Q4H"
@@ -308,199 +323,184 @@
             "code": "Q4H:PRN"
         },
         {
-            "code": "Q8H"
-        },
-        {
-            "code": "ONCE PER LUMEN (1 LUMEN)"
-        },
-        {
-            "code": "5X/DAY"
-        },
-        {
-            "code": "PREOP"
-        },
-        {
-            "code": "Q3H:PRN"
-        },
-        {
-            "code": "SEE INSULIN CHART"
-        },
-        {
-            "code": "ASDIR8"
-        },
-        {
-            "code": "Q5MIN:PRN"
-        },
-        {
-            "code": "MRX1:PRN"
-        },
-        {
-            "code": "TID:PRN"
-        },
-        {
-            "code": "STAT"
-        },
-        {
-            "code": "TITRATE TO EFFECT"
-        },
-        {
-            "code": "ONCE PER LUMEN (3 LUMEN)"
-        },
-        {
-            "code": "QIDWMHS"
-        },
-        {
-            "code": "Q 8H"
-        },
-        {
-            "code": "QIDPCHS"
-        },
-        {
-            "code": "QIDACHS"
-        },
-        {
-            "code": "QSAT"
-        },
-        {
-            "code": "BID:PRN"
-        },
-        {
-            "code": "PREOP ONCE, MR1:PRN"
-        },
-        {
-            "code": "Q30MIN"
-        },
-        {
-            "code": "6X/DAY"
-        },
-        {
-            "code": "Q2W"
-        },
-        {
-            "code": "2X"
-        },
-        {
-            "code": "LUNCH"
-        },
-        {
-            "code": "MRX2:PRN"
-        },
-        {
-            "code": "1X:ASDIR"
-        },
-        {
-            "code": "PRN"
-        },
-        {
-            "code": "IV DRIP"
-        },
-        {
-            "code": "QTHUR"
-        },
-        {
-            "code": "ONCE NOW"
-        },
-        {
-            "code": "Q2H PER MOVIPREP PROTOCOL"
-        },
-        {
-            "code": "ONCE MR1"
-        },
-        {
-            "code": "EVERY 5 WEEKS"
-        },
-        {
-            "code": "Q1H:PRN"
-        },
-        {
-            "code": "Q3MO"
-        },
-        {
-            "code": "Q2H:PRN"
+            "code": "Q4HWA"
         },
         {
             "code": "Q4WEEKS"
         },
         {
-            "code": "DINNER"
+            "code": "Q5 MIN"
+        },
+        {
+            "code": "Q5H:PRN"
+        },
+        {
+            "code": "Q5MIN"
+        },
+        {
+            "code": "Q5MIN:PRN"
+        },
+        {
+            "code": "Q6-8H:PRN"
+        },
+        {
+            "code": "Q6H"
         },
         {
             "code": "Q6H AND PRN"
         },
         {
-            "code": "EVERY 2 WEEKS"
+            "code": "Q6H:ASDIR"
         },
         {
-            "code": "4X/WEEK"
+            "code": "Q6H:PRN"
         },
         {
-            "code": "QMON"
+            "code": "Q6WEEKS"
         },
         {
-            "code": "TIDAC"
+            "code": "Q72H"
         },
         {
-            "code": "Q8WEEKS"
-        },
-        {
-            "code": "ONCE MR2"
-        },
-        {
-            "code": "BIDPC"
-        },
-        {
-            "code": "Q1H"
-        },
-        {
-            "code": "8X/DAY"
+            "code": "Q8H"
         },
         {
             "code": "Q8H:ASDIR"
         },
         {
-            "code": "QFRI"
+            "code": "Q8H:PRN"
         },
         {
-            "code": "NOW X1"
+            "code": "Q8WEEKS"
         },
         {
-            "code": "5X/DAY:PRN"
-        },
-        {
-            "code": "EVERY OTHER DAY"
+            "code": "Q96H"
         },
         {
             "code": "Q9WEEKS"
         },
         {
-            "code": "HS:PRN"
+            "code": "QAM"
         },
         {
-            "code": "X1 PRN"
+            "code": "QAM:PRN"
         },
         {
-            "code": "Q30MIN:PRN"
+            "code": "QFRI"
         },
         {
-            "code": "ONCE PER LUMEN (4 LUMEN)"
+            "code": "QHD"
         },
         {
-            "code": "TID W/MEALS"
+            "code": "QHS"
         },
         {
-            "code": "TIDPC"
+            "code": "QHS:PRN"
+        },
+        {
+            "code": "QID"
+        },
+        {
+            "code": "QID:PRN"
+        },
+        {
+            "code": "QIDACHS"
+        },
+        {
+            "code": "QIDPCHS"
+        },
+        {
+            "code": "QIDWMHS"
+        },
+        {
+            "code": "QMON"
+        },
+        {
+            "code": "QMONTHUR"
+        },
+        {
+            "code": "QMOWEFR"
+        },
+        {
+            "code": "QODHS"
+        },
+        {
+            "code": "QOW"
+        },
+        {
+            "code": "QPM"
+        },
+        {
+            "code": "QPM:PRN"
+        },
+        {
+            "code": "QSAT"
+        },
+        {
+            "code": "QSUN"
+        },
+        {
+            "code": "QTHUR"
+        },
+        {
+            "code": "QTUES"
+        },
+        {
+            "code": "QTUTHSA"
+        },
+        {
+            "code": "QTUTHUR"
         },
         {
             "code": "QWED"
         },
         {
-            "code": "Q3-4H:PRN"
+            "code": "SEE INSULIN CHART"
         },
         {
-            "code": "DAILY18"
+            "code": "STAT"
         },
         {
-            "code": "EVERY 8 WEEKS"
+            "code": "TID"
+        },
+        {
+            "code": "TID W/MEALS"
+        },
+        {
+            "code": "TID:PRN"
+        },
+        {
+            "code": "TIDAC"
+        },
+        {
+            "code": "TIDPC"
+        },
+        {
+            "code": "TITRATE TO"
+        },
+        {
+            "code": "TITRATE TO EFFECT"
+        },
+        {
+            "code": "TITRATE TO RASS"
+        },
+        {
+            "code": "X1"
+        },
+        {
+            "code": "X1 PRN"
+        },
+        {
+            "code": "X1 PRN SHIVERING"
+        },
+        {
+            "code": "X1, THEN POST HD"
+        },
+        {
+            "code": "X1:PRN"
+        },
+        {
+            "code": "X2 PRN"
         }
     ]
 }

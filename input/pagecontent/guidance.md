@@ -14,6 +14,10 @@ An exemplar patient generated using the MIMIC-IV profiles will appear as Figure 
 
 Modelling was completed to map the MIMIC-IV tables into FHIR. More detail can be found on the [MIMIC-IV Mappings] and [MIMIC-IV-ED Mappings] pages.
 
+### Dates and times
+MIMIC-IV records dates and times without a time zone, and shifts them into the future to deidentify patients. Every dateTime and instant in MIMIC-IV-on-FHIR is the MIMIC-IV wall-clock time with the offset `+00:00` (e.g. `2132-12-17 09:15:00` becomes `2132-12-17T09:15:00+00:00`). The offset does not mean that the times are in UTC: it only keeps the digits the same as in MIMIC-IV. Previous versions of MIMIC-IV-on-FHIR used offsets of `-04:00` or `-05:00`, which changed the digits of times that fall in a daylight saving transition.
+
+
 ### Administration Profiles
 The majority of profiles reference MimicPatient and MimicEncounter. The referencing is useful to group together patient related resources or encounter specific resources.
 
@@ -34,7 +38,7 @@ The single hospital Beth Isreal Deaconess Medical Center(BIDMC) is captured as a
 Charted observations capture the momement to moment documentation that occurs in both the emergency department and the ICU. Profiles were kept distinct to keep the provenance of information clear.
 
 #### [MimicObservationChartevents]
-Charted events in the ICU include over 60 categories of entries. The events can include alarms, dialysis, line insertions and much more. The codes used for these are specific to the source hospital systems so are not in a standardized SNOMED codes.
+Charted events in the ICU include over 60 categories of entries. The events can include alarms, dialysis, line insertions and much more. The codes used for these are specific to the source hospital systems so are not in a standardized SNOMED codes. Most charted events have a single value, either a number (valueQuantity) or text (valueString). When an event has both a number and a text option, such as a Glasgow Coma Scale response, the observation has no value and instead has two components with the same code as the observation: one with the number and one with the text.
 
 #### [MimicObservationDatetimeevents]
 Datetime events occur in the ICU and document time sensitive information. For example timing for care plans and access line insertions can be documented here.
@@ -104,15 +108,15 @@ Medicaiton history that is discoverd in the ED is stored in MimicMedicationState
 
 ### Order Profiles
 #### [MimicCondition]
-Disease and diagnsois that are documented throughout a patients hospital stay are captured in MimicCondition. The diagnoses codes are either ICD9 or ICD10.
+Disease and diagnsois that are documented throughout a patients hospital stay are captured in MimicCondition. The diagnosis codes are either ICD-9-CM or ICD-10-CM, using the standard code systems (see the [Terminology Guide]).
 
 #### [MimicProcedure]
-The procedure profiles were kept separate to make the provenance of information clear (main vs ED vs ICU). The procedure orders are captured as either ICD9 or ICD10.
+The procedure profiles were kept separate to make the provenance of information clear (main vs ED vs ICU). The procedure orders are captured as either ICD-9-CM or ICD-10-PCS, using the standard code systems (see the [Terminology Guide]).
 
 #### [MimicProcedureED]
 The MimicProcedureED profile only captures ED specific procedures. In MIMIC-IV the only procedures that occur are either triaging or vital sign taking. These codes are captured as SNOMED-CT codes.
 
 #### [MimicProcedureICU]
-A small subset of procedures are specifically documented in the ICU for the MIMIC-IV database. These procedures are captured in MimicProcedureICU and include imaging, ventalation, and intubation. The information collected is primarily timing and procedure codes in ICD9 or ICD10.
+A small subset of procedures are specifically documented in the ICU for the MIMIC-IV database. These procedures are captured in MimicProcedureICU and include imaging, ventalation, and intubation. The information collected is primarily timing and the ICU item codes from d_items.
 
 {% include link-list.md %}

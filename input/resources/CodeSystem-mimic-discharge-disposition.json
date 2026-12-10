@@ -7,7 +7,7 @@
     "name": "MimicDischargeDisposition",
     "title": "MimicDischargeDisposition",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "The discharge disposition for MIMIC",
     "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-discharge-disposition",
@@ -17,61 +17,61 @@
             "code": "ACUTE HOSPITAL"
         },
         {
-            "code": "REHAB"
-        },
-        {
-            "code": "LEFT AGAINST MEDICAL ADVICE"
-        },
-        {
-            "code": "OTHER"
-        },
-        {
-            "code": "PSYCH FACILITY"
-        },
-        {
-            "code": "EXPIRED"
-        },
-        {
-            "code": "HOME"
+            "code": "ADMITTED"
         },
         {
             "code": "AGAINST ADVICE"
         },
         {
-            "code": "TRANSFER"
-        },
-        {
-            "code": "HOSPICE"
-        },
-        {
-            "code": "ELOPED"
-        },
-        {
-            "code": "SKILLED NURSING FACILITY"
-        },
-        {
-            "code": "OTHER FACILITY"
+            "code": "ASSISTED LIVING"
         },
         {
             "code": "CHRONIC/LONG TERM ACUTE CARE"
         },
         {
-            "code": "HOME HEALTH CARE"
+            "code": "DIED"
+        },
+        {
+            "code": "ELOPED"
+        },
+        {
+            "code": "EXPIRED"
         },
         {
             "code": "HEALTHCARE FACILITY"
         },
         {
+            "code": "HOME"
+        },
+        {
+            "code": "HOME HEALTH CARE"
+        },
+        {
+            "code": "HOSPICE"
+        },
+        {
+            "code": "LEFT AGAINST MEDICAL ADVICE"
+        },
+        {
             "code": "LEFT WITHOUT BEING SEEN"
         },
         {
-            "code": "ADMITTED"
+            "code": "OTHER"
         },
         {
-            "code": "ASSISTED LIVING"
+            "code": "OTHER FACILITY"
         },
         {
-            "code": "DIED"
+            "code": "PSYCH FACILITY"
+        },
+        {
+            "code": "REHAB"
+        },
+        {
+            "code": "SKILLED NURSING FACILITY"
+        },
+        {
+            "code": "TRANSFER"
         }
     ]
 }

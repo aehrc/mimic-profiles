@@ -20,7 +20,7 @@ Usage: #example
 * name.use = #official
 * name.family = "Patient_10000032"
 * gender = #female
-* birthDate = "2128-05-06"
+* birthDate = "2128-01-01" // 1 January of anchor_year (2180) minus anchor_age (52)
 * deceasedDateTime = "2180-09-09"
 * maritalStatus = $HL7MartialStatus#W
 * communication.language = urn:ietf:bcp:47#en

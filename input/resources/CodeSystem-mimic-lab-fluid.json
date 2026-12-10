@@ -7,12 +7,27 @@
     "name": "MimicLabFluid",
     "title": "MimicLabFluid",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "The lab fluid that is captured for the specimen",
     "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-lab-fluid",
     "content": "complete",
     "concept": [
+        {
+            "code": "Ascites"
+        },
+        {
+            "code": "Blood"
+        },
+        {
+            "code": "Bone Marrow"
+        },
+        {
+            "code": "Cerebrospinal Fluid"
+        },
+        {
+            "code": "Fluid"
+        },
         {
             "code": "I"
         },
@@ -20,31 +35,16 @@
             "code": "Joint Fluid"
         },
         {
-            "code": "Pleural"
-        },
-        {
-            "code": "Bone Marrow"
-        },
-        {
-            "code": "Ascites"
-        },
-        {
-            "code": "Fluid"
-        },
-        {
-            "code": "Stool"
-        },
-        {
             "code": "Other Body Fluid"
+        },
+        {
+            "code": "Pleural"
         },
         {
             "code": "Q"
         },
         {
-            "code": "Cerebrospinal Fluid"
-        },
-        {
-            "code": "Blood"
+            "code": "Stool"
         },
         {
             "code": "Urine"

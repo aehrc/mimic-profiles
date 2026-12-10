@@ -7,8 +7,8 @@ Usage:          #example
 
 * identifier.system = $IdentifierEncounterED
 * identifier.value = "22429197"
-* period.start = 2147-12-30T06:45:00-05:00
-* period.end = 2147-12-30T09:33:00-05:00
+* period.start = 2147-12-30T06:45:00+00:00
+* period.end = 2147-12-30T09:33:00+00:00
 * subject = Reference(ExampleMimicPatientED)
 * diagnosis.rank = 1
 * diagnosis.condition = Reference(ExampleMimicConditionED)

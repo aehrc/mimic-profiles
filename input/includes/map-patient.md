@@ -3,7 +3,7 @@
 |patients|subject_id|Patient.id|[MimicPatient]|Convert to UUID5|
 |patients|subject_id|Patient.identifier|[MimicPatient]||
 |patients|gender|Patient.gender|[MimicPatient]||
-|patients|anchor_age|Patient.birthDate|[MimicPatient]|Using transfers.intime as a relative point to create a birthDate|
+|patients|anchor_year, anchor_age|Patient.birthDate|[MimicPatient]|1 January of the year anchor_year minus anchor_age. MIMIC-IV only records the age in years, so this is an approximate date of birth|
 |patients|dod|Patient.deceasedDateTime|[MimicPatient]||
 |patients|gender|Patient.extension:birthsex|[MimicPatient]||
 |admissions|ethnicity|Patient.extension:race|[MimicPatient]|Map MIMIC ethnicity to the FHIR race categories|

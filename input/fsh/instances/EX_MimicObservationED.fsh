@@ -9,6 +9,6 @@ Usage:          #example
 * partOf = Reference(ExampleMimicProcedureED)
 * subject = Reference(ExampleMimicPatientED)
 * encounter = Reference(ExampleMimicEncounterED)
-* effectiveDateTime = 2154-12-10T02:04:00.000Z
+* effectiveDateTime = 2154-12-10T02:04:00+00:00
 * code = $LNC#8661-1 "Chief complaint - Reported" // chiefcomplaint
 * valueString = "Abdominal distention"

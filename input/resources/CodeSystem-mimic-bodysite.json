@@ -7,245 +7,185 @@
     "name": "MimicBodysite",
     "title": "MimicBodysite",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "The bodysite codes for MIMIC",
     "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-bodysite",
     "content": "complete",
     "concept": [
         {
-            "code": "Right Ulnar"
-        },
-        {
-            "code": "L Ventricular"
-        },
-        {
-            "code": "Left Humeral Head"
-        },
-        {
-            "code": "RL Ant Forearm Lateral"
-        },
-        {
-            "code": "Right Subclavian"
-        },
-        {
-            "code": "LU Ant Forearm"
-        },
-        {
-            "code": "R Hand Medial"
-        },
-        {
-            "code": "Other"
-        },
-        {
-            "code": "Right Antecube"
-        },
-        {
-            "code": "R Wrist"
-        },
-        {
-            "code": "Right Accessory Cephalic"
-        },
-        {
-            "code": "Right Cephalic Lower Arm"
-        },
-        {
-            "code": "Left Axilla."
-        },
-        {
-            "code": "Left Digital"
-        },
-        {
-            "code": "Left Basilic Upper Arm"
-        },
-        {
-            "code": "Left Basilic Lower Arm"
-        },
-        {
-            "code": "Right Foot"
-        },
-        {
-            "code": "RL Post Forearm"
-        },
-        {
-            "code": "R Subclavian"
-        },
-        {
-            "code": "R Hand Lateral"
-        },
-        {
-            "code": "Right Axilla."
-        },
-        {
-            "code": "Right Basilic Upper Arm"
-        },
-        {
-            "code": "L Intraparenchymal"
-        },
-        {
-            "code": "Left Radial"
+            "code": "Central"
         },
         {
             "code": "Central."
         },
         {
-            "code": "Left Antecubital"
+            "code": "L Antecube"
         },
         {
-            "code": "R Wrist Lateral"
-        },
-        {
-            "code": "R Antecube"
-        },
-        {
-            "code": "Left Femoral"
-        },
-        {
-            "code": "R Ventricular"
-        },
-        {
-            "code": "Left Femoral."
-        },
-        {
-            "code": "R Wrist Medial"
-        },
-        {
-            "code": "Left IJ."
-        },
-        {
-            "code": "Left Antecube"
-        },
-        {
-            "code": "Left Upper Arm"
-        },
-        {
-            "code": "Left Metacarpal"
-        },
-        {
-            "code": "Right EJ"
-        },
-        {
-            "code": "Left Accessory Basilic"
-        },
-        {
-            "code": "Central"
-        },
-        {
-            "code": "RU Ant Forearm Lateral"
-        },
-        {
-            "code": "LL Ant Forearm"
-        },
-        {
-            "code": "Right above Antecubital"
-        },
-        {
-            "code": "Right IJ."
-        },
-        {
-            "code": "RU Ant Forearm Medial"
-        },
-        {
-            "code": "Right Axilla"
-        },
-        {
-            "code": "Right Metacarpal"
-        },
-        {
-            "code": "L Subclavian"
-        },
-        {
-            "code": "Right Accessory Basilic"
-        },
-        {
-            "code": "Right IJ"
-        },
-        {
-            "code": "Left Median Cubital"
-        },
-        {
-            "code": "LU Ant Forearm Lateral"
-        },
-        {
-            "code": "Left Proximal Tibia"
-        },
-        {
-            "code": "Right Radial"
-        },
-        {
-            "code": "Left above Antecubital"
-        },
-        {
-            "code": "RU Post Forearm"
-        },
-        {
-            "code": "R Femoral"
+            "code": "L Femoral"
         },
         {
             "code": "L Foot"
         },
         {
-            "code": "Right Brachial"
-        },
-        {
-            "code": "Right Proximal Tibia"
-        },
-        {
-            "code": "Left Side Head"
-        },
-        {
-            "code": "LL Ant Forearm Medial"
-        },
-        {
             "code": "L Hand"
         },
         {
-            "code": "Left Cephalic Upper Arm"
-        },
-        {
-            "code": "Left Accessory Cephalic"
-        },
-        {
-            "code": "R Intraparenchymal"
-        },
-        {
-            "code": "Right Basilic Lower Arm"
-        },
-        {
-            "code": "Urethral"
-        },
-        {
-            "code": "L Wrist Medial"
-        },
-        {
-            "code": "RL Ant Forearm"
-        },
-        {
-            "code": "Right Brachial."
+            "code": "L Hand Lateral"
         },
         {
             "code": "L Hand Medial"
         },
         {
-            "code": "Right Femoral"
+            "code": "L Intraparenchymal"
         },
         {
-            "code": "Ostomy"
+            "code": "L Subclavian"
         },
         {
-            "code": "Right Digital"
+            "code": "L Ventricular"
         },
         {
-            "code": "Right Antecubital"
+            "code": "L Wrist"
         },
         {
-            "code": "LU Post Forearm"
+            "code": "L Wrist Lateral"
+        },
+        {
+            "code": "L Wrist Medial"
+        },
+        {
+            "code": "LL Ant Forearm"
         },
         {
             "code": "LL Ant Forearm Lateral"
         },
         {
-            "code": "Right Side Head"
+            "code": "LL Ant Forearm Medial"
+        },
+        {
+            "code": "LL Post Forearm"
+        },
+        {
+            "code": "LU Ant Forearm"
+        },
+        {
+            "code": "LU Ant Forearm Lateral"
+        },
+        {
+            "code": "LU Ant Forearm Medial"
+        },
+        {
+            "code": "LU Post Forearm"
+        },
+        {
+            "code": "Left Accessory Basilic"
+        },
+        {
+            "code": "Left Accessory Cephalic"
+        },
+        {
+            "code": "Left Antecube"
+        },
+        {
+            "code": "Left Antecubital"
+        },
+        {
+            "code": "Left Axilla"
+        },
+        {
+            "code": "Left Axilla."
+        },
+        {
+            "code": "Left Basilic Lower Arm"
+        },
+        {
+            "code": "Left Basilic Upper Arm"
+        },
+        {
+            "code": "Left Brachial"
+        },
+        {
+            "code": "Left Brachial."
+        },
+        {
+            "code": "Left Cephalic Lower Arm"
+        },
+        {
+            "code": "Left Cephalic Upper Arm"
+        },
+        {
+            "code": "Left Digital"
+        },
+        {
+            "code": "Left EJ"
+        },
+        {
+            "code": "Left External Jugular"
+        },
+        {
+            "code": "Left Femoral"
+        },
+        {
+            "code": "Left Femoral."
+        },
+        {
+            "code": "Left Foot"
+        },
+        {
+            "code": "Left Humeral Head"
+        },
+        {
+            "code": "Left IJ"
+        },
+        {
+            "code": "Left IJ."
+        },
+        {
+            "code": "Left Lower Quadrant"
+        },
+        {
+            "code": "Left Median Cubital"
+        },
+        {
+            "code": "Left Metacarpal"
+        },
+        {
+            "code": "Left Proximal Tibia"
+        },
+        {
+            "code": "Left Radial"
+        },
+        {
+            "code": "Left Side Head"
+        },
+        {
+            "code": "Left Subclavian"
+        },
+        {
+            "code": "Left Upper Arm"
+        },
+        {
+            "code": "Left Upper Quadrant"
+        },
+        {
+            "code": "Left above Antecubital"
+        },
+        {
+            "code": "Lumbar"
+        },
+        {
+            "code": "Ostomy"
+        },
+        {
+            "code": "Other"
+        },
+        {
+            "code": "R Antecube"
+        },
+        {
+            "code": "R Femoral"
         },
         {
             "code": "R Foot"
@@ -254,91 +194,151 @@
             "code": "R Hand"
         },
         {
-            "code": "L Femoral"
+            "code": "R Hand Lateral"
         },
         {
-            "code": "Lumbar"
+            "code": "R Hand Medial"
         },
         {
-            "code": "Right Humeral Head"
+            "code": "R Intraparenchymal"
         },
         {
-            "code": "Right Upper Quadrant"
+            "code": "R Subclavian"
         },
         {
-            "code": "Right External Jugular"
+            "code": "R Ventricular"
         },
         {
-            "code": "Left Brachial."
+            "code": "R Wrist"
         },
         {
-            "code": "Left Foot"
+            "code": "R Wrist Lateral"
+        },
+        {
+            "code": "R Wrist Medial"
+        },
+        {
+            "code": "RL Ant Forearm"
+        },
+        {
+            "code": "RL Ant Forearm Lateral"
         },
         {
             "code": "RL Ant Forearm Medial"
         },
         {
-            "code": "Left External Jugular"
+            "code": "RL Post Forearm"
         },
         {
             "code": "RU Ant Forearm"
         },
         {
-            "code": "Left Brachial"
+            "code": "RU Ant Forearm Lateral"
         },
         {
-            "code": "Right Femoral."
+            "code": "RU Ant Forearm Medial"
         },
         {
-            "code": "Left Lower Quadrant"
+            "code": "RU Post Forearm"
         },
         {
-            "code": "L Wrist Lateral"
+            "code": "Right Accessory Basilic"
         },
         {
-            "code": "Left Cephalic Lower Arm"
+            "code": "Right Accessory Cephalic"
         },
         {
-            "code": "Right Median Cubital"
+            "code": "Right Antecube"
         },
         {
-            "code": "L Antecube"
+            "code": "Right Antecubital"
         },
         {
-            "code": "L Wrist"
+            "code": "Right Axilla"
         },
         {
-            "code": "Left Subclavian"
+            "code": "Right Axilla."
         },
         {
-            "code": "Right Upper Arm"
+            "code": "Right Basilic Lower Arm"
         },
         {
-            "code": "Left Upper Quadrant"
+            "code": "Right Basilic Upper Arm"
         },
         {
-            "code": "Right Lower Quadrant"
+            "code": "Right Brachial"
+        },
+        {
+            "code": "Right Brachial."
+        },
+        {
+            "code": "Right Cephalic Lower Arm"
         },
         {
             "code": "Right Cephalic Upper Arm"
         },
         {
-            "code": "Left EJ"
+            "code": "Right Digital"
         },
         {
-            "code": "L Hand Lateral"
+            "code": "Right EJ"
         },
         {
-            "code": "Left Axilla"
+            "code": "Right External Jugular"
         },
         {
-            "code": "LU Ant Forearm Medial"
+            "code": "Right Femoral"
         },
         {
-            "code": "LL Post Forearm"
+            "code": "Right Femoral."
         },
         {
-            "code": "Left IJ"
+            "code": "Right Foot"
+        },
+        {
+            "code": "Right Humeral Head"
+        },
+        {
+            "code": "Right IJ"
+        },
+        {
+            "code": "Right IJ."
+        },
+        {
+            "code": "Right Lower Quadrant"
+        },
+        {
+            "code": "Right Median Cubital"
+        },
+        {
+            "code": "Right Metacarpal"
+        },
+        {
+            "code": "Right Proximal Tibia"
+        },
+        {
+            "code": "Right Radial"
+        },
+        {
+            "code": "Right Side Head"
+        },
+        {
+            "code": "Right Subclavian"
+        },
+        {
+            "code": "Right Ulnar"
+        },
+        {
+            "code": "Right Upper Arm"
+        },
+        {
+            "code": "Right Upper Quadrant"
+        },
+        {
+            "code": "Right above Antecubital"
+        },
+        {
+            "code": "Urethral"
         }
     ]
 }

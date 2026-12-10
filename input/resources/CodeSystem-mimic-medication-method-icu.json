@@ -7,26 +7,26 @@
     "name": "MimicMedicationMethodIcu",
     "title": "MimicMedicationMethodIcu",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "The medication delivery method used in the ICU for MIMIC",
     "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-medication-method-icu",
     "content": "complete",
     "concept": [
         {
-            "code": "Non Iv Meds"
+            "code": "Bolus"
         },
         {
-            "code": "Drug Push"
+            "code": "Continuous IV"
         },
         {
             "code": "Continuous Med"
         },
         {
-            "code": "Bolus"
+            "code": "Drug Push"
         },
         {
-            "code": "Continuous IV"
+            "code": "Non Iv Meds"
         }
     ]
 }

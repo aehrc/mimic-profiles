@@ -13,6 +13,6 @@ Usage: #example
 * category = $ObservationCategory#laboratory "Laboratory"
 * code = $MimicMicrobiologyAntibiotic_CS#90005 "CEFAZOLIN"
 * subject = Reference(ExampleMimicPatient)
-* effectiveDateTime = "2181-08-25T12:56:00-04:00"
+* effectiveDateTime = "2181-08-25T12:56:00+00:00"
 * valueCodeableConcept = $ObservationInterpretation_CS#S
 * derivedFrom = Reference(ExampleMimicObservationMicroOrg)
