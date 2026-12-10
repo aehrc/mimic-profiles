@@ -47,7 +47,7 @@ Alias: $MimicSpecimenType = http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-speci
 Alias: $ObservationInterpretation = http://hl7.org/fhir/ValueSet/observation-interpretation
 Alias: $MimicMicroInterpretation = http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-micro-interpretation
 
-// External terminology (binding-analysis 2026-07-10)
+// External terminology
 Alias: $VSNullFlavor = http://terminology.hl7.org/ValueSet/v3-NullFlavor
 Alias: $VSActPriority = http://terminology.hl7.org/ValueSet/v3-ActPriority
 Alias: $VSLocationPhysicalType = http://hl7.org/fhir/ValueSet/location-physical-type

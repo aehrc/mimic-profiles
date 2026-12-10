@@ -41,7 +41,7 @@ Description:    "A MedicationStatement resource that represents each record in t
 * medicationCodeableConcept.coding[ndcMimicCode] ^short = "NDC in the 11-digit form (medrecon.ndc), when the hyphenated form is not known"
 * medicationCodeableConcept.coding[etccodeCode].system = $ETC // URL correct but no defined code system..
 
-// per-slice bindings (binding-analysis 2026-07-10); the NDC slices are left
+// per-slice bindings; the NDC slices are left
 // unbound, as each already fixes the code system
 * medicationCodeableConcept.coding[gsnCode] from $GSN_VS (required)
 * medicationCodeableConcept.coding[etccodeCode] from $ETC_VS (required)
