@@ -12,7 +12,7 @@
 |admissions|dischtime|Encounter.period.end|[MimicEncounter]|| 
 |hcpcsevents|hcpcs_cd|Encounter.type.coding.system|[MimicEncounter]|Assigned by the format of the code: five digits, or four digits followed by F, T, U or M, is CPT (`http://www.ama-assn.org/go/cpt`); a letter followed by four digits is HCPCS Level II (`http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets`)|
 |hcpcsevents|hcpcs_cd|Encounter.type.coding.code|[MimicEncounter]|One Encounter.type for each hcpcsevents row, in seq_num order|
-|hcpcsevents|short_description|Encounter.type.coding.display|[MimicEncounter]|For CPT codes this is the CPT section name rather than a description of the code|
+|hcpcsevents|short_description|Encounter.type.coding.display|[MimicEncounter]|HCPCS Level II codes only. CPT codings have no display, as MIMIC-IV records only the CPT section name for them|
 |services|curr_service|Encounter.serviceType|[MimicEncounter]||
 |transfers|careunit|Encounter.location.reference|[MimicEncounter]||
 |transfers|intime|Encounter.location.period.start|[MimicEncounter]||
