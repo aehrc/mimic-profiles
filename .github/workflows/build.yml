@@ -60,11 +60,13 @@ jobs:
             -o input-cache/publisher.jar
 
       # The repository contains the HL7 helper scripts (_genonce.sh and others),
-      # which the IG Publisher reports as an error unless they are accepted.
+      # which the IG Publisher reports as an error unless they are accepted. The
+      # template of this guide is based on the HL7 base template, which runs
+      # scripts and so has to be trusted explicitly.
       - name: Run the IG Publisher
         run: |
           java -Xms2g -Xmx6g -jar input-cache/publisher.jar -ig . \
-            -tx "$TX_SERVER" -allow-committed-scripts
+            -tx "$TX_SERVER" -allow-committed-scripts -trust-template fhir.base.template
 
       - name: Check the QA report
         run: |
