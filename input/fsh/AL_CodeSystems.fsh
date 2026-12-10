@@ -26,8 +26,13 @@ Alias: $MimicMedicationRouteCS = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimi
 
 // condition
 Alias: $ConditionCategory = http://terminology.hl7.org/CodeSystem/condition-category
-Alias: $MimicDiagnosisIcd10 = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-diagnosis-icd10
-Alias: $MimicDiagnosisIcd9 = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-diagnosis-icd9
+
+// standard code systems for diagnoses, procedures and services
+Alias: $ICD9CM = http://hl7.org/fhir/sid/icd-9-cm
+Alias: $ICD10CM = http://hl7.org/fhir/sid/icd-10-cm
+Alias: $ICD10PCS = http://www.cms.gov/Medicare/Coding/ICD10
+Alias: $CPT = http://www.ama-assn.org/go/cpt
+Alias: $HCPCS = http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets
 
 // encounter
 Alias: $HL7ActCode = http://terminology.hl7.org/CodeSystem/v3-ActCode
@@ -43,7 +48,6 @@ Alias: $HL7MartialStatus = http://terminology.hl7.org/CodeSystem/v3-MaritalStatu
 // procedures
 Alias: $SCT = http://snomed.info/sct 
 Alias: $EventStatus = http://hl7.org/fhir/event-status
-Alias: $MimicProcedureICD9_CS = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-procedure-icd9
 Alias: $MimicProcedureCategory_CS = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-procedure-category
 
 // observations

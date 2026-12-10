@@ -104,15 +104,15 @@ Medicaiton history that is discoverd in the ED is stored in MimicMedicationState
 
 ### Order Profiles
 #### [MimicCondition]
-Disease and diagnsois that are documented throughout a patients hospital stay are captured in MimicCondition. The diagnoses codes are either ICD9 or ICD10.
+Disease and diagnsois that are documented throughout a patients hospital stay are captured in MimicCondition. The diagnosis codes are either ICD-9-CM or ICD-10-CM, using the standard code systems (see the [Terminology Guide]).
 
 #### [MimicProcedure]
-The procedure profiles were kept separate to make the provenance of information clear (main vs ED vs ICU). The procedure orders are captured as either ICD9 or ICD10.
+The procedure profiles were kept separate to make the provenance of information clear (main vs ED vs ICU). The procedure orders are captured as either ICD-9-CM or ICD-10-PCS, using the standard code systems (see the [Terminology Guide]).
 
 #### [MimicProcedureED]
 The MimicProcedureED profile only captures ED specific procedures. In MIMIC-IV the only procedures that occur are either triaging or vital sign taking. These codes are captured as SNOMED-CT codes.
 
 #### [MimicProcedureICU]
-A small subset of procedures are specifically documented in the ICU for the MIMIC-IV database. These procedures are captured in MimicProcedureICU and include imaging, ventalation, and intubation. The information collected is primarily timing and procedure codes in ICD9 or ICD10.
+A small subset of procedures are specifically documented in the ICU for the MIMIC-IV database. These procedures are captured in MimicProcedureICU and include imaging, ventalation, and intubation. The information collected is primarily timing and the ICU item codes from d_items.
 
 {% include link-list.md %}

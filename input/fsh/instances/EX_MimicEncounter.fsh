@@ -8,7 +8,7 @@ Usage: #example
 * identifier.value = "22429197"
 * identifier.assigner = Reference(ExampleMimicOrganization)
 * class = $MimicAdmissionClassCS#"EW EMER."
-* type = $SCT#308335008 "Patient encounter procedure"
+* type = $HCPCS#G0378 "Hospital observation per hr"
 * serviceType = $MimicServicesCS#TRAUM
 * priority = $ActPriorityCS#EM "emergency" // real data uses v3-ActPriority (R/EL/EM/UR), not mimic-admission-type
 * subject = Reference(ExampleMimicPatient)
