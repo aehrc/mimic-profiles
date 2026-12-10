@@ -16,7 +16,7 @@ Usage: #example
 Instance: ExampleMimicObservationCharteventsTextComponent
 InstanceOf: MimicObservationChartevents
 Title: "Example Observation chartevents resource MIMIC-IV with a number and text"
-Description: "An example of a MIMIC-IV Observation chartevents resource for a row that has both a number (valuenum) and text (value). The number is the valueQuantity, and the text, which is not just the number restated, is carried in a component with the same code as the observation."
+Description: "An example of a MIMIC-IV Observation chartevents resource for a row that has both a number (valuenum) and text (value). As the text is not just the number restated, the observation has no value, and has two components with the same code as the observation: one with the number and one with the text."
 Usage: #example
 
 * status = #final
@@ -26,6 +26,7 @@ Usage: #example
 * encounter = Reference(ExampleMimicEncounter)
 * effectiveDateTime = "2132-12-15T16:00:00+00:00"
 * issued = "2132-12-15T17:22:00+00:00"
-* valueQuantity.value = 1
-* component.code = $MimicCharteventsDItems_CS#223900 "GCS - Verbal Response"
-* component.valueString = "No Response-ETT"
+* component[quantity].code = $MimicCharteventsDItems_CS#223900 "GCS - Verbal Response"
+* component[quantity].valueQuantity.value = 1
+* component[text].code = $MimicCharteventsDItems_CS#223900 "GCS - Verbal Response"
+* component[text].valueString = "No Response-ETT"

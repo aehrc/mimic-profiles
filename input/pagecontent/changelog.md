@@ -19,7 +19,7 @@ This version matches MIMIC-IV-on-FHIR as produced by the DuckDB build in [mimic-
 #### Data changes from upstream fixes by Felix Naumann
 - Times are the MIMIC wall-clock time with the offset `+00:00`, rather than `-04:00` or `-05:00`.
 - `Patient.birthDate` is 1 January of `anchor_year` minus `anchor_age`.
-- Chart events that have both a number and text keep the text in a component.
+- Chart events that have both a number and a text option (e.g. "No Response-ETT" with the number 1) have no value, and record the number and the text in two components with the same code as the observation, so that the text is not lost.
 
 #### Documentation
 - The mapping tables, terminology guide and medication background describe the changes above.

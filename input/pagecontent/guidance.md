@@ -38,7 +38,7 @@ The single hospital Beth Isreal Deaconess Medical Center(BIDMC) is captured as a
 Charted observations capture the momement to moment documentation that occurs in both the emergency department and the ICU. Profiles were kept distinct to keep the provenance of information clear.
 
 #### [MimicObservationChartevents]
-Charted events in the ICU include over 60 categories of entries. The events can include alarms, dialysis, line insertions and much more. The codes used for these are specific to the source hospital systems so are not in a standardized SNOMED codes.
+Charted events in the ICU include over 60 categories of entries. The events can include alarms, dialysis, line insertions and much more. The codes used for these are specific to the source hospital systems so are not in a standardized SNOMED codes. Most charted events have a single value, either a number (valueQuantity) or text (valueString). When an event has both a number and a text option, such as a Glasgow Coma Scale response, the observation has no value and instead has two components with the same code as the observation: one with the number and one with the text.
 
 #### [MimicObservationDatetimeevents]
 Datetime events occur in the ICU and document time sensitive information. For example timing for care plans and access line insertions can be documented here.
