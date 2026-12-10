@@ -1,5 +1,5 @@
 ### MIMIC-ED to FHIR Mappings
-The MIMIC-ED database was converted into FHIR. The tables from MIMIC-ED were each mapped to a one or more resources. The diagram below depicts these mappings:
+The MIMIC-ED database was converted into FHIR. The conversion is done by the [mimic-fhir](https://github.com/kind-lab/mimic-fhir) build, which transforms the MIMIC CSV files with SQL in [DuckDB](https://duckdb.org/) and writes the resources of each profile as FHIR R4 NDJSON and as a [Parquet on FHIR](https://github.com/aehrc/parquet-on-fhir) table. The tables from MIMIC-ED were each mapped to a one or more resources. The diagram below depicts these mappings:
 
 
 {% include img.html img="mimic-ed-fhir-mappings.png" caption="Overall mappings MIMIC-ED to FHIR" %}

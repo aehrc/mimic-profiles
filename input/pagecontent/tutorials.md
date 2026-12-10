@@ -1,10 +1,10 @@
-The MIMIC IG and MIMIC-IV-on-FHIR data can be used on any FHIR server. Two example tutorials have been built to show the implementation of MIMIC on a FHIR Server.
+The MIMIC IG and MIMIC-IV-on-FHIR data can be used with any FHIR server or FHIR analytics tool. MIMIC-IV-on-FHIR is provided as FHIR R4 NDJSON, with one file for each profile, and as [Parquet on FHIR](https://github.com/aehrc/parquet-on-fhir) tables (see [Downloads]).
 
-### HAPI FHIR Tutorial
-[HAPI FHIR](https://hapifhir.io/) is one of the most commonly used open source FHIR Servers. There is extensive community support and development for HAPI FHIR. The MIMIC-IV-on-FHIR data can be deployed on a HAPI FHIR server and used in applications. A tutorial to import and query the datastore in HAPI FHIR can be found in the [mimic-fhir repository](https://github.com/kind-lab/mimic-fhir/tree/main/tutorial) 
+### Loading the data into a FHIR server
+The NDJSON files can be loaded into a FHIR server that supports bulk import, such as [HAPI FHIR](https://hapifhir.io/), one of the most commonly used open source FHIR servers. The CodeSystems and ValueSets in the [package](downloads.html#package-file) should be loaded first, so that the server can resolve the MIMIC terminology.
 
-### Pathling Tutorial
-[Pathling](https://pathling.csiro.au/) is an analytics optimized FHIR Server. The additional features and queries in Pathling make it an useful tool for exploring the MIMIC-IV-on-FHIR datastore. A tutorail to import and query the datastore in Pathling can be found in the [mimic-fhir repository](https://github.com/kind-lab/mimic-fhir/tree/main/tutorial) 
+### Analysing the data
+[Pathling](https://pathling.csiro.au/) is a set of tools for FHIR analytics. It can read the NDJSON files directly, and the Parquet on FHIR tables can also be queried with any tool that reads Parquet, such as DuckDB or Apache Spark.
 
 ### Future Work
 Additionally there will be work to generate more tutorials for cloud platforms to use the MIMIC-IV-on-FHIR data. Read more in the [Roadmap] section.
