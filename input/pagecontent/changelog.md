@@ -25,6 +25,5 @@ This version matches MIMIC-IV-on-FHIR as produced by the DuckDB build in [mimic-
 - The mapping tables, terminology guide and medication background describe the changes above.
 - The guide describes how the data is produced: a DuckDB build in mimic-fhir that writes FHIR R4 NDJSON and Parquet on FHIR.
 
-### First release
-Version 2.0 is the first version of the MIMIC Implementation Guide
-- The versioning of the MIMIC IG aims to sync with the versioning of MIMIC-IV
+### Earlier versions
+Versions up to 1.3.0 were the first releases of the MIMIC Implementation Guide, and have no change log entries. The versioning of the MIMIC IG was originally intended to follow the versioning of MIMIC-IV.
