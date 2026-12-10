@@ -93,6 +93,9 @@
 [MimicDiagnosisICD]: ValueSet-mimic-diagnosis-icd.html
 [MimicEncounterType]: ValueSet-mimic-encounter-type.html
 [MimicMedication]: ValueSet-mimic-medication.html
+[MimicMedicationWithUnknown]: ValueSet-mimic-medication-with-unknown.html
+[MimicMedicationPoeIvVS]: ValueSet-mimic-medication-poe-iv.html
+[MimicObservationComponentVital]: ValueSet-mimic-observation-component-vital.html
 [MimicOutputeventsDItems]: ValueSet-mimic-outputevents-d-items.html
 [MimicProcedureeventsDItems]: ValueSet-mimic-procedureevents-d-items.html
 [MimicProcedureICD]: ValueSet-mimic-procedure-icd.html
