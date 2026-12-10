@@ -23,7 +23,7 @@ Diagnoses, procedures, encounter types and, where possible, medications are code
 | diagnoses_icd, ed diagnosis (icd_version 10) | ICD-10-CM | `http://hl7.org/fhir/sid/icd-10-cm` | Decimal point after the third character (e.g. `A02.1`) | Set |
 | procedures_icd (icd_version 9) | ICD-9-CM | `http://hl7.org/fhir/sid/icd-9-cm` | Decimal point after the second digit (e.g. `38.93`) | Not set |
 | procedures_icd (icd_version 10) | ICD-10-PCS | `http://www.cms.gov/Medicare/Coding/ICD10` | As recorded (e.g. `02H633Z`) | Set |
-| hcpcsevents (five digits, or four digits and a letter) | CPT | `http://www.ama-assn.org/go/cpt` | As recorded (e.g. `93454`) | Not set |
+| hcpcsevents (five digits, or four digits followed by F, T, U or M) | CPT | `http://www.ama-assn.org/go/cpt` | As recorded (e.g. `93454`) | Not set |
 | prescriptions.ndc, medrecon.ndc (hyphenated form known) | NDC | `http://hl7.org/fhir/sid/ndc` | 10-digit form with hyphens (e.g. `0143-1769-01`) | Not set |
 | hcpcsevents (a letter and four digits) | HCPCS Level II | `http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets` | As recorded (e.g. `G0378`) | Not set |
 {: .grid}

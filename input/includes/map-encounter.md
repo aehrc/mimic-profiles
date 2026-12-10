@@ -10,7 +10,7 @@
 |admissions|admittime|Encounter.period.start|[MimicEncounter]||
 |admissions|dischtime|Encounter.period.end|[MimicEncounter]|| 
 |admissions|dischtime|Encounter.period.end|[MimicEncounter]|| 
-|hcpcsevents|hcpcs_cd|Encounter.type.coding.system|[MimicEncounter]|Assigned by the format of the code: a letter followed by four digits is HCPCS Level II (`http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets`), otherwise CPT (`http://www.ama-assn.org/go/cpt`)|
+|hcpcsevents|hcpcs_cd|Encounter.type.coding.system|[MimicEncounter]|Assigned by the format of the code: five digits, or four digits followed by F, T, U or M, is CPT (`http://www.ama-assn.org/go/cpt`); a letter followed by four digits is HCPCS Level II (`http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets`)|
 |hcpcsevents|hcpcs_cd|Encounter.type.coding.code|[MimicEncounter]|One Encounter.type for each hcpcsevents row, in seq_num order|
 |hcpcsevents|short_description|Encounter.type.coding.display|[MimicEncounter]|For CPT codes this is the CPT section name rather than a description of the code|
 |services|curr_service|Encounter.serviceType|[MimicEncounter]||
