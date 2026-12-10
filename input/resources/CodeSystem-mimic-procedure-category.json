@@ -7,7 +7,7 @@
     "name": "MimicProcedureCategory",
     "title": "MimicProcedureCategory",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "The procedure category codes for MIMIC",
     "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-procedure-category",

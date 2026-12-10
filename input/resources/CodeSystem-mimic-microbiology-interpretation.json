@@ -7,23 +7,23 @@
     "name": "MimicMicrobiologyInterpretation",
     "title": "MimicMicrobiologyInterpretation",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
     "description": "The microbiology result interpretation codes in  MIMIC",
     "valueSet": "http://mimic.mit.edu/fhir/mimic/ValueSet/mimic-microbiology-interpretation",
     "content": "complete",
     "concept": [
         {
-            "code": "P"
+            "code": "I"
         },
         {
-            "code": "S"
+            "code": "P"
         },
         {
             "code": "R"
         },
         {
-            "code": "I"
+            "code": "S"
         }
     ]
 }

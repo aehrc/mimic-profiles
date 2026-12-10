@@ -7,9 +7,9 @@
     "name": "MimicMedication",
     "title": "MimicMedication",
     "status": "draft",
-    "date": "2022-09-21T13:59:43-04:00",
+    "date": "2026-12-10T12:36:59+10:00",
     "publisher": "KinD Lab",
-    "description": "All medication codesystems combined for MIMIC. Contains medication-formulary-drug-cd, medication-icu, medication-name, medication-gsn, medication-ndc and the standard NDC code system (http://hl7.org/fhir/sid/ndc)",
+    "description": "All medication codesystems combined for MIMIC. Contains medication-formulary-drug-cd, medication-gsn, medication-name, medication-icu, the National Drug Codes that have a hyphenated form (http://hl7.org/fhir/sid/ndc) and those that do not (medication-ndc)",
     "compose": {
         "include": [
             {
