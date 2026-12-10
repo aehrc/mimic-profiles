@@ -14,6 +14,10 @@ An exemplar patient generated using the MIMIC-IV profiles will appear as Figure 
 
 Modelling was completed to map the MIMIC-IV tables into FHIR. More detail can be found on the [MIMIC-IV Mappings] and [MIMIC-IV-ED Mappings] pages.
 
+### Dates and times
+MIMIC-IV records dates and times without a time zone, and shifts them into the future to deidentify patients. Every dateTime and instant in MIMIC-IV-on-FHIR is the MIMIC-IV wall-clock time with the offset `+00:00` (e.g. `2132-12-17 09:15:00` becomes `2132-12-17T09:15:00+00:00`). The offset does not mean that the times are in UTC: it only keeps the digits the same as in MIMIC-IV. Previous versions of MIMIC-IV-on-FHIR used offsets of `-04:00` or `-05:00`, which changed the digits of times that fall in a daylight saving transition.
+
+
 ### Administration Profiles
 The majority of profiles reference MimicPatient and MimicEncounter. The referencing is useful to group together patient related resources or encounter specific resources.
 

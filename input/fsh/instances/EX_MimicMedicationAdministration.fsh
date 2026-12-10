@@ -10,7 +10,7 @@ Usage: #example
 * medicationCodeableConcept.text = "Gabapentin 100mg Capsule"
 * subject = Reference(ExampleMimicPatient)
 * context = Reference(ExampleMimicEncounter)
-* effectiveDateTime = "2146-10-09T20:50:00-04:00"
+* effectiveDateTime = "2146-10-09T20:50:00+00:00"
 * request = Reference(ExampleMimicMedicationRequest)
 * dosage.text = "1"
 * dosage.method = $MimicMedicationMethodCS#Administered

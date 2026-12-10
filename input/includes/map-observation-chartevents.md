@@ -7,7 +7,9 @@
 |chartevents|storetime|Observation.issued|[MimicObservationChartevents]||
 |chartevents|valuenum|Observation.valueQuantity.value|[MimicObservationChartevents]||
 |chartevents|valueuom|Observation.valueQuantity.unit|[MimicObservationChartevents]|Used for both unit and code element|
-|chartevents|value|Observation.valueString|[MimicObservationChartevents]|Only store valueString if valueQuantity is not present|
+|chartevents|value|Observation.valueString|[MimicObservationChartevents]|Only when valuenum is NULL|
+|chartevents|value|Observation.component.valueString|[MimicObservationChartevents]|When valuenum is not NULL and value is not just the number restated (e.g. 'No Response-ETT' for 1, but not '87' for 87)|
+|d_items|itemid, label|Observation.component.code|[MimicObservationChartevents]|The same coding as Observation.code; only set with component.valueString|
 |chartevents|lownormalvalue|Observation.referenceRange.low.value|[MimicObservationChartevents]||
 |chartevents|valueuom|Observation.referenceRange.low.unit|[MimicObservationChartevents]|Used for both unit and code element|
 |chartevents|highnormalvalue|Observation.referenceRange.high.value|[MimicObservationChartevents]||

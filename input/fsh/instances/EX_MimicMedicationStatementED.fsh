@@ -11,6 +11,6 @@ Usage:          #example
 * medicationCodeableConcept.coding[gsnCode] = $GSN_CS#063395
 * medicationCodeableConcept.coding[ndcCode] = $NDC#10135-123-01
 * medicationCodeableConcept.coding[etccodeCode] = $ETC#00000577 "Analgesic or Antipyretic Non-Opioid"
-* dateAsserted = 2177-02-13T03:31:00.000Z 
+* dateAsserted = 2177-02-13T03:31:00+00:00 
 * subject = Reference(ExampleMimicPatientED)
 * context = Reference(ExampleMimicEncounterED)

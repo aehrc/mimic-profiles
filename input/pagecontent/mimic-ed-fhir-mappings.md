@@ -4,7 +4,7 @@ The MIMIC-ED database was converted into FHIR. The tables from MIMIC-ED were eac
 
 {% include img.html img="mimic-ed-fhir-mappings.png" caption="Overall mappings MIMIC-ED to FHIR" %}
 
-Custom profiles were created to house the tables coming into FHIR. This was necessary to handle the unique terminology coming from MIMIC-ED. In the following sections you will see tables detailing the mapping from each MIMIC-ED table to these MIMIC-FHIR profiles.
+Custom profiles were created to house the tables coming into FHIR. This was necessary to handle the unique terminology coming from MIMIC-ED. In the following sections you will see tables detailing the mapping from each MIMIC-ED table to these MIMIC-FHIR profiles. All times are written as the MIMIC wall-clock time with the offset `+00:00`, as described in [Dates and times](guidance.html#dates-and-times).
 
 ### Condition
 {% include map-condition-ed.md %}

@@ -8,7 +8,7 @@ Usage: #example
 * code = $ICD9CM#99.15 "Parenteral infusion of concentrated nutritional substances"
 * subject = Reference(ExampleMimicPatient)
 * encounter = Reference(ExampleMimicEncounter)
-* performedDateTime = "2136-04-11T00:00:00-04:00"
+* performedDateTime = "2136-04-11T00:00:00+00:00"
 
 Instance: ExampleMimicProcedureIcd10
 InstanceOf: MimicProcedure

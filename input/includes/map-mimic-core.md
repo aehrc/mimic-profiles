@@ -3,8 +3,8 @@
 | **Table: patients**|
 | subject\_id            | Patient.identifier                             | [MimicPatient]        | Also create a patient name with Patient\_<subject\_id>                               |
 | gender                 | Patient.gender                                 | [MimicPatient]        | Need to slightly map to match FHIR format. Also used to infer the extension.birthSex |
-| anchor\_age            | Patient.birthDate                              | [MimicPatient]        | Use transfers.intime to calculate an approximate birthDate                           |
-| anchor\_year           | \-                                             | \-                    | Not needed, but could create extension if desired                                    |
+| anchor\_age            | Patient.birthDate                              | [MimicPatient]        | 1 January of anchor\_year minus anchor\_age, as an approximate birthDate |
+| anchor\_year           | Patient.birthDate | [MimicPatient] | Used with anchor\_age to calculate birthDate |
 | anchor\_year\_group    | \-                                             | \-                    | Not needed, but could create extension if desired                                    |
 | dod                    | Patient.deceasedDateTime                       | [MimicPatient]        |                                                                                      |
 | **Table: admissions**|
@@ -29,7 +29,7 @@
 | transfer\_id           | \-                                             | \-                    |                                                                                      |
 | eventtype              | \-                                             | \-                    |                                                                                      |
 | careunit               | \-                                             | \-                    |                                                                                      |
-| intime                 | birthDate                                      | [MimicPatient]        | Used to calculate a birthdate based on intime and anchor\_age                        |
+| intime                 | \- | \- | Not used |
 | outtime                | \-                                             | \-                    |                                                                                      |
 {: .grid #grid}
 
