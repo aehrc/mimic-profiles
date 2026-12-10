@@ -47,13 +47,11 @@ jobs:
         with:
           node-version: lts/*
 
+      # The IG Publisher runs SUSHI itself, so it only needs to be installed.
       - name: Install SUSHI
         run: |
           npm install -g fsh-sushi
           sushi --version
-
-      - name: Run SUSHI
-        run: sushi .
 
       - name: Download the IG Publisher
         run: |
