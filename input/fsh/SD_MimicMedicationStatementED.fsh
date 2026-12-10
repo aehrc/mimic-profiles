@@ -25,19 +25,23 @@ Description:    "A MedicationStatement resource that represents each record in t
 // Slicing logic of medication[x] coding (multiple codes: gsn, ndc, etccode)
 * medicationCodeableConcept.coding ^slicing.discriminator.type = #pattern
 * medicationCodeableConcept.coding ^slicing.discriminator.path = "system"
-* medicationCodeableConcept.coding ^slicing.rules = #closed // full-data extraction (2026-07-10) saw only gsn/ndc/etc systems across 8.1M rows
+* medicationCodeableConcept.coding ^slicing.rules = #closed // gsn, ndc and etc are the only codes recorded in medrecon
 * medicationCodeableConcept.coding ^slicing.description = "Slice based on the medicationCodeableConcept.coding pattern"
 
 // Define slices
 * medicationCodeableConcept.coding contains
        gsnCode 0..1 and
        ndcCode 0..1 and
+       ndcMimicCode 0..1 and
        etccodeCode 0..
 * medicationCodeableConcept.coding[gsnCode].system = $GSN_CS // No defined code system..
 * medicationCodeableConcept.coding[ndcCode].system = $NDC
+* medicationCodeableConcept.coding[ndcCode] ^short = "NDC in the 10-digit hyphenated form (medrecon.ndc), when the hyphenated form is known"
+* medicationCodeableConcept.coding[ndcMimicCode].system = $MimicMedicationNDC
+* medicationCodeableConcept.coding[ndcMimicCode] ^short = "NDC in the 11-digit form (medrecon.ndc), when the hyphenated form is not known"
 * medicationCodeableConcept.coding[etccodeCode].system = $ETC // URL correct but no defined code system..
 
-// per-slice bindings (binding-analysis 2026-07-10); ndcCode stays unbound —
-// no terminology server hosts sid/ndc, the slice already pins the system URI
+// per-slice bindings (binding-analysis 2026-07-10); the NDC slices are left
+// unbound, as each already fixes the code system
 * medicationCodeableConcept.coding[gsnCode] from $GSN_VS (required)
 * medicationCodeableConcept.coding[etccodeCode] from $ETC_VS (required)

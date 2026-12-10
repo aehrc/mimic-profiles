@@ -6,7 +6,9 @@ Usage: #example
 
 * status = #completed
 * category = http://terminology.hl7.org/CodeSystem/medication-admin-category#inpatient "Inpatient" // CHECK, added later, mimic CS?
-* medicationCodeableConcept = $MimicMedicationFormDrug#GABA100
+* medicationCodeableConcept.coding[formularyDrugCd] = $MimicMedicationFormDrug#GABA100
+* medicationCodeableConcept.coding[name] = $MimicMedicationName#Gabapentin
+* medicationCodeableConcept.text = "Gabapentin 100mg Capsule"
 * subject = Reference(ExampleMimicPatient)
 * context = Reference(ExampleMimicEncounter)
 * effectiveDateTime = "2146-10-09T20:50:00-04:00"

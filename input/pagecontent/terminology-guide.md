@@ -2,7 +2,7 @@
 MIMIC-IV contained a number of standard and non-standard terminologies. The MIMIC IG adopted widespread code systems when possible (e.g. SNOMED CT), and otherwise created a new CodeSystem with relevant terms found in the database (e.g. drug names). The standard code systems used are described in [Standard code systems](#standard-code-systems); all other CodeSystems are listed on the [Artifacts] page. In most situations, a single CodeSystem resource is used in a single ValueSet resource to bind all observed terms for a given field in MIMIC-IV. The terminology used in the MIMIC IG breaks into five categories:
 1. [Required ValueSets](#required-valuesets)\: Systems that needed to be mapped to.
 2. [Extensible ValueSets](#extensible-valuesets)\: Systems that were mapped to if possible, or extended with custom codes.
-3. [Standard code systems](#standard-code-systems)\: Standard code systems used directly, such as ICD, CPT and HCPCS.
+3. [Standard code systems](#standard-code-systems)\: Standard code systems used directly, such as ICD, CPT, HCPCS and NDC.
 4. [Custom ValueSets](#custom-valuesets)\: ValueSets that did not fit with any current FHIR terminology systems
 5. [Custom CodeSystems](#custom-codesystems)\: CodeSystems that did not fit with any current FHIR terminology systems
 
@@ -15,7 +15,7 @@ In the situation of a required ValueSet (ie Patient.gender bound to Administrati
 In the situation of an extensible ValueSet (ie Patient.maritalStatus bound to MaritalStatus), mappings occurred if the codes from MIMIC-IV fit into the ValueSet. If codes from MIMIC-IV did not fit in the ValueSet, these codes were added to make a new extended ValueSet. Again with the base FHIR resources, the number of extensible ValueSets are minimal so only a small group of ValueSets were extended.
 
 ### Standard code systems
-Diagnoses, procedures and encounter types are coded with the standard code systems, using the URIs from [HL7 Terminology (THO)](https://terminology.hl7.org/). The ValueSets that these elements are bound to include each of these code systems in full, without pinning a version.
+Diagnoses, procedures, encounter types and, where possible, medications are coded with the standard code systems, using the URIs from [HL7 Terminology (THO)](https://terminology.hl7.org/). The ValueSets that these elements are bound to include each of these code systems in full, without pinning a version.
 
 | Source | Code system | URI | Code format | Coding.version |
 | --- | --- | --- | --- | --- |
@@ -24,10 +24,13 @@ Diagnoses, procedures and encounter types are coded with the standard code syste
 | procedures_icd (icd_version 9) | ICD-9-CM | `http://hl7.org/fhir/sid/icd-9-cm` | Decimal point after the second digit (e.g. `38.93`) | Not set |
 | procedures_icd (icd_version 10) | ICD-10-PCS | `http://www.cms.gov/Medicare/Coding/ICD10` | As recorded (e.g. `02H633Z`) | Set |
 | hcpcsevents (five digits, or four digits and a letter) | CPT | `http://www.ama-assn.org/go/cpt` | As recorded (e.g. `93454`) | Not set |
+| prescriptions.ndc, medrecon.ndc (hyphenated form known) | NDC | `http://hl7.org/fhir/sid/ndc` | 10-digit form with hyphens (e.g. `0143-1769-01`) | Not set |
 | hcpcsevents (a letter and four digits) | HCPCS Level II | `http://www.cms.gov/Medicare/Coding/HCPCSReleaseCodeSets` | As recorded (e.g. `G0378`) | Not set |
 {: .grid}
 
 MIMIC-IV stores ICD codes without the decimal point, so the codes are reformatted as described in [Using ICD with HL7 Standards](https://terminology.hl7.org/ICD.html). ICD-10-CM and ICD-10-PCS are revised every year, and MIMIC-IV does not record which release was used. `Coding.version` is set to the fiscal year of the earliest annual CMS release that contains the code (e.g. `2016`), and is left out for codes that are not in any release from 2016 onwards. ICD-9-CM, CPT and HCPCS codings have no version. `hcpcsevents` rows are assigned to CPT or HCPCS Level II based on the format of the code. The display of each coding is the description recorded in MIMIC-IV, which may differ from the display in the code system: for CPT codes, MIMIC-IV records the section name (e.g. "Cardiovascular") rather than a description of the code.
+
+MIMIC-IV stores NDCs in the 11-digit form without hyphens, from which the position of the hyphens cannot always be worked out. The 10-digit hyphenated form required by [Using NDC with HL7 Standards](https://terminology.hl7.org/NDC.html) is looked up in the RxNorm NDC history. NDCs whose hyphenated form is not known are coded in their 11-digit form with the MIMIC code system [MimicMedicationNDC], which contains only these codes.
 
 Previous versions of this guide defined MIMIC copies of these code systems (`mimic-diagnosis-icd9`, `mimic-diagnosis-icd10`, `mimic-procedure-icd9`, `mimic-procedure-icd10` and `mimic-hcpcs-cd`). These have been removed, so that terminology servers and validators can recognise the codes, and so that the hierarchies and maps that are defined for the standard code systems can be used with them.
 

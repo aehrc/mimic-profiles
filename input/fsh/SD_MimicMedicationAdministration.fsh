@@ -26,6 +26,23 @@ Description:    "A MIMIC medication administration profile based on the base FHI
 // mimic-medication + v3-NullFlavor#UNK: 931 of 27.7M rows carry UNK where the
 // administered drug could not be coded (intentional upstream ETL null-flavoring)
 * medication[x] from $MimicMedicationWithUnknown (required)
+* medicationCodeableConcept.text ^short = "The product description or medication name recorded in the source row"
+
+// one coding for each code recorded in the source row, sliced on the code system
+* medicationCodeableConcept.coding ^slicing.discriminator.type = #pattern
+* medicationCodeableConcept.coding ^slicing.discriminator.path = "system"
+* medicationCodeableConcept.coding ^slicing.rules = #closed
+* medicationCodeableConcept.coding ^slicing.description = "One coding for each code recorded in the source row: the product code and the medication name, or UNK when neither is recorded"
+* medicationCodeableConcept.coding contains
+    formularyDrugCd 0..1 and
+    name 0..1 and
+    unknown 0..1
+* medicationCodeableConcept.coding[formularyDrugCd].system = $MimicMedicationFormDrug
+* medicationCodeableConcept.coding[formularyDrugCd] ^short = "Product code (emar_detail.product_code)"
+* medicationCodeableConcept.coding[name].system = $MimicMedicationName
+* medicationCodeableConcept.coding[name] ^short = "Medication name (emar.medication)"
+* medicationCodeableConcept.coding[unknown].system = $NullFlavor
+* medicationCodeableConcept.coding[unknown] ^short = "UNK, when there is no product code or medication name"
 * dosage.method from $MimicMedicationMethod
 * dosage.route from $MimicMedicationRoute
 * dosage.site from $MimicMedicationSite

@@ -11,6 +11,8 @@ Alias: $ActPriorityCS = http://terminology.hl7.org/CodeSystem/v3-ActPriority
 
 // medication
 Alias: $NDC = http://hl7.org/fhir/sid/ndc
+Alias: $MimicMedicationNDC = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-medication-ndc
+Alias: $NullFlavor = http://terminology.hl7.org/CodeSystem/v3-NullFlavor
 Alias: $GSN_CS = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-medication-gsn
 Alias: $ETC = http://mimic.mit.edu/fhir/mimic/CodeSystem/mimic-medication-etc
 Alias: $MedicationDispenseStatus = http://terminology.hl7.org/CodeSystem/medicationdispense-status

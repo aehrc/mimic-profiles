@@ -11,8 +11,9 @@
 |emar_detail|event_txt|MedicationAdministration.route|[MedicationAdministration]||
 |emar_detail|infusion_rate|MedicationAdministration.rateQuantity.value|[MedicationAdministration]||
 |emar_detail|infusion_rate_unit|MedicationAdministration.rateQuantity.unit|[MedicationAdministration]|also set for code element|
-|emar_detail|product_code|MedicationAdministration.medicationCodeableConcept|[MimicMedicationAdministration]|product code used if present|
-|emar|medication|MedicationAdministration.medicationCodeableConcept|[MimicMedicationAdministration]|medication used if product code not present|
+|emar_detail|product_code|MedicationAdministration.medicationCodeableConcept.coding:formularyDrugCd|[MimicMedicationAdministration]|Set when present (mimic-medication-formulary-drug-cd)|
+|emar|medication|MedicationAdministration.medicationCodeableConcept.coding:name|[MimicMedicationAdministration]|Set when present (mimic-medication-name)|
+|emar_detail, emar|product_description, medication|MedicationAdministration.medicationCodeableConcept.text|[MimicMedicationAdministration]|emar_detail.product_description if present, otherwise emar.medication|
 |poe|order_type|MedicationAdministration.medicationCodeableConcept|[MimicMedicationAdministration]|Used for IV and TPN medication|
 {: .grid #grid}
 
