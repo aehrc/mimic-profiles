@@ -1,0 +1,87 @@
+# Builds the implementation guide with SUSHI and the IG Publisher on every push
+# and pull request, fails if the QA report has any errors, and uploads the built
+# guide (including qa.html) as an artifact.
+#
+# Author: John Grimes
+
+name: Build
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  # Terminology server used by the IG Publisher.
+  TX_SERVER: https://tx.fhir.org
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+
+      - name: Install Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Install Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+
+      - name: Install Jekyll
+        run: |
+          gem install jekyll bundler
+          jekyll --version
+
+      - name: Install Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+
+      - name: Install SUSHI
+        run: |
+          npm install -g fsh-sushi
+          sushi --version
+
+      - name: Run SUSHI
+        run: sushi .
+
+      - name: Download the IG Publisher
+        run: |
+          mkdir -p input-cache
+          curl -sSfL https://github.com/HL7/fhir-ig-publisher/releases/latest/download/publisher.jar \
+            -o input-cache/publisher.jar
+
+      # The repository contains the HL7 helper scripts (_genonce.sh and others),
+      # which the IG Publisher reports as an error unless they are accepted.
+      - name: Run the IG Publisher
+        run: |
+          java -Xms2g -Xmx6g -jar input-cache/publisher.jar -ig . \
+            -tx "$TX_SERVER" -allow-committed-scripts
+
+      - name: Check the QA report
+        run: |
+          jq -r '"Errors: \(.errs), warnings: \(.warnings), hints: \(.hints)"' output/qa.json \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+          errors=$(jq '.errs' output/qa.json)
+          if [ "$errors" -ne 0 ]; then
+            echo "::error::The IG Publisher QA report has $errors errors, see qa.html in the artifact."
+            exit 1
+          fi
+
+      - name: Upload the implementation guide
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: implementation-guide
+          path: output/
+          if-no-files-found: warn
